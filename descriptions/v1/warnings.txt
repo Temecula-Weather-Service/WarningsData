@@ -48,45 +48,6 @@ People are urged to secure loose objects that could be blown around or damaged b
 
 -----
 
-Special Marine Warning — Special Marine Warning issued by Temecula Weather Service
-ID: TWS-20261229-1798576828
-Effective: 2026-12-29T20:40:28Z
-Expires: 2026-12-29T21:00:00Z
-
-Special Marine Warning
-Temecula Weather Service
-December 29, 2026 at 12:40 PM PST
-
-The Temecula Weather Service has issued a
-
-* Special Marine Warning for...
-  [Affected counties, cities, and areas]
-
-* Until 1:00 PM PST on December 29.
-
-* At 12:34 PM PST, a storm was located near off-shore Santa Cruz, moving stationary at 7 mph.
-
-HAZARD... Wind gusts of 24 mph.
-
-SOURCE... Radar indicated.
-
-* Locations impacted include...
-  [Cities, towns, neighborhoods, highways, airports, schools, and landmarks]
-
-&&
-
-LAT...LON [polygon coordinates]
-TIME...MOT...LOC [storm time, movement, and location]
-WIND THREAT... [Radar indicated / Observed]
-MAX WIND GUST... [speed] MPH
-
-$$
-
-INSTRUCTIONS
-
-
------
-
 Severe Thunderstorm Warning — Severe Thunderstorm Warning issued by Temecula Weather Service
 ID: TWS-20261229-1798576616
 Effective: 2026-12-29T20:36:56Z
