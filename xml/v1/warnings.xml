@@ -1,2 +1,47 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<warnings xmlns:cap="urn:oasis:names:tc:emergency:cap:1.2" source="Temecula Weather Service" independent="true" updated="2026-12-29T20:28:36Z"><note>Independent weather information; not an official NWS or NOAA warning product.</note></warnings>
+<warnings xmlns="urn:oasis:names:tc:emergency:cap:1.2" xmlns:cap="urn:oasis:names:tc:emergency:cap:1.2" source="Temecula Weather Service" independent="true" updated="2026-12-29T20:36:57Z"><note>Independent weather information; not an official NWS or NOAA warning product.</note><alert><identifier>TWS-20261229-1798576616</identifier><sender>warnings.temeculaweatherservice.com</sender><sent>2026-12-29T20:36:56Z</sent><status>Actual</status><msgType>Alert</msgType><scope>Public</scope><category>Met</category><event>Severe Thunderstorm Warning</event><urgency>Immediate</urgency><severity>Severe</severity><certainty>Observed</certainty><effective>2026-12-29T20:36:56Z</effective><expires>2026-12-29T21:34:30Z</expires><headline>Severe Thunderstorm Warning issued by Temecula Weather Service</headline><description>Severe Thunderstorm Warning
+Temecula Weather Service
+December 29, 2026 at 12:36 PM PST
+
+The Temecula Weather Service has issued a
+
+* Severe Thunderstorm Warning for...
+  [Affected counties, cities, and areas]
+
+* Until 1:34 PM PST on December 29.
+
+* At 12:34 PM PST, a storm was located near Temecula, CA, moving ENE at 25 mph.
+
+HAZARD... Wind gusts of 67 mph, Hail up to 3333 inches in diameter, and Possible tornado.
+
+SOURCE... TEST SOURCE.
+
+IMPACT... Damage to roofs is expected. Flying debris may be dangerous.
+
+* Locations impacted include...
+  [Cities, towns, neighborhoods, highways, airports, schools, and landmarks]
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+For your protection move to an interior room on the lowest floor of a sturdy building, away from windows.
+
+If you are outdoors, in a mobile home, or in a vehicle, move to the closest substantial shelter and protect yourself from flying debris.
+
+Torrential rainfall may cause localized flash flooding. Do not drive your vehicle through flooded roadways.
+
+People are urged to secure loose objects that could be blown around or damaged by the wind.
+
+You should monitor later forecasts and be alert for possible Flood Warnings. Those living in areas prone to flooding should be prepared to take action and move to higher ground should flooding develop.
+
+You should monitor later forecasts and be alert for possible Severe Thunderstorm Warnings.
+
+&amp;&amp;
+
+LAT...LON [polygon coordinates]
+TIME...MOT...LOC [storm time, movement, and location]
+HAIL THREAT... [Radar indicated / Observed]
+MAX HAIL SIZE... [size]
+WIND THREAT... [Radar indicated / Observed]
+MAX WIND GUST... [speed] MPH
+
+$$</description><instruction>For your protection move to an interior room on the lowest floor of a sturdy building, away from windows. If you are outdoors, in a mobile home, or in a vehicle, move to the closest substantial shelter and protect yourself from flying debris. Torrential rainfall may cause localized flash flooding. Do not drive your vehicle through flooded roadways. People are urged to secure loose objects that could be blown around or damaged by the wind. You should monitor later forecasts and be alert for possible Flood Warnings. Those living in areas prone to flooding should be prepared to take action and move to higher ground should flooding develop. You should monitor later forecasts and be alert for possible Severe Thunderstorm Warnings.</instruction><area><areaDesc>See warning polygon</areaDesc><polygon>33.45473231474201,-117.30886142578126 33.45587807357188,-116.99849765625001 33.65843865509672,-117.05342929687501 33.66415380295632,-117.34731357421876 33.45473231474201,-117.30886142578126</polygon></area></alert></warnings>
