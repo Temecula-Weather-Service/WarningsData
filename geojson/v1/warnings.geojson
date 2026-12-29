@@ -4,8 +4,74 @@
   "metadata": {
     "sender": "Temecula Weather Service",
     "source": "Independent weather information; not an official NWS or NOAA product",
-    "updated": "2026-12-29T23:23:56Z",
-    "activeCount": 0
+    "updated": "2026-12-29T23:39:04Z",
+    "activeCount": 1
   },
-  "features": []
+  "features": [
+    {
+      "type": "Feature",
+      "id": "TWS-20261229-1798587543",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -123.44609897460938,
+              38.67835410856393
+            ],
+            [
+              -122.99840610351563,
+              38.27842950304305
+            ],
+            [
+              -123.84435336914063,
+              37.37815138255238
+            ],
+            [
+              -124.38543002929688,
+              37.70699322666303
+            ],
+            [
+              -123.44609897460938,
+              38.67835410856393
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "TWS-20261229-1798587543",
+        "sender": "Temecula Weather Service",
+        "event": "Special Marine Warning",
+        "status": "Actual",
+        "messageType": "Alert",
+        "sent": "2026-12-29T23:39:03Z",
+        "effective": "2026-12-29T23:39:03Z",
+        "expires": "2026-12-30T00:27:44Z",
+        "threat": "None",
+        "hazards": [
+          "Wind gusts of 40 mph"
+        ],
+        "sources": [
+          "Radar indicated"
+        ],
+        "impacts": [
+          "small vessels"
+        ],
+        "actions": [
+          "Move to safe harbor immediately. Gusty winds and higher waves can capsize or damage vessels. Wear a life jacket and stay below deck if possible."
+        ],
+        "headline": "Special Marine Warning issued by Temecula Weather Service",
+        "description": "UNOFFICIAL - not a National Weather Service product\n\nSpecial Marine Warning\nTemecula Weather Service\nDecember 29, 2026 at 3:39 PM PST\n\nThe Temecula Weather Service has issued a\n\n* Special Marine Warning for...\n  Waters from Point Arena to Point Reyes 10-60 NM, Coastal Waters from Point Arena to Point Reyes California out to 10 nm, Sonoma County, Marin County, and Waters from Point Reyes to Pigeon Point 10-60 NM\n\n* Until 4:27 PM PST on December 29.\n\n* At 3:27 PM PST, a line of storms was located near [location], moving ESE at 48 knots.\n\nHAZARD... Wind gusts of 35 knots.\n\nSOURCE... Radar indicated.\n\nIMPACT... Hazardous conditions for small vessels.\n\n* Locations impacted include...\n  open waters within the warning polygon\n\nPRECAUTIONARY/PREPAREDNESS ACTIONS...\n\nMove to safe harbor immediately. Gusty winds and higher waves can capsize or damage vessels. Wear a life jacket and stay below deck if possible.\n\n&&\n\nLAT...LON 3868 12345 3828 12300 3738 12384 3771 12439\nTIME...MOT...LOC 2327Z, moving ESE at 48 knots, near [location]\nWIND THREAT... Radar indicated\nMAX WIND GUST... 35 KT\n\n$$",
+        "instruction": "Move to safe harbor immediately. Gusty winds and higher waves can capsize or damage vessels. Wear a life jacket and stay below deck if possible.",
+        "areas": [],
+        "storm": {
+          "observedAt": "2026-12-29T23:27:44.476Z",
+          "location": "[location]",
+          "movementDirection": "ESE",
+          "movementMph": 55
+        },
+        "revision": 1
+      }
+    }
+  ]
 }
