@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
+  <identifier>TWS-FEED-EMPTY</identifier>
+  <sender>warnings.temeculaweatherservice.com</sender>
+  <sent>2026-01-01T00:00:00-08:00</sent>
+  <status>Test</status>
+  <msgType>Report</msgType>
+  <scope>Public</scope>
+  <note>Empty feed. This is an independent Temecula Weather Service feed, not an official NWS or NOAA product.</note>
+</alert>
