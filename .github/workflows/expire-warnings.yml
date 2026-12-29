@@ -1,0 +1,53 @@
+name: Expire warnings
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "*/5 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: expire-warnings
+
+jobs:
+  expire:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Remove warnings as they expire
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          deadline=$((SECONDS + 20400))
+
+          # Stay running while warnings are active. Re-read main at least once
+          # a minute so newly published or extended warnings are picked up.
+          while [ "$SECONDS" -lt "$deadline" ]; do
+            git fetch -q origin main
+            git reset -q --hard origin/main
+            next=$(python3 .github/scripts/expire_warnings.py)
+
+            if ! git diff --quiet; then
+              git commit -qam "Remove expired warnings"
+              # The publisher may have pushed first; if so, start over.
+              git push -q origin HEAD:main || { sleep 5; continue; }
+              # Pushes made with GITHUB_TOKEN don't rebuild GitHub Pages.
+              gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds" --silent ||
+                echo "::warning::Could not request a GitHub Pages rebuild"
+            fi
+
+            [ -n "$next" ] || break
+            sleep $((next < 60 ? next : 60))
+          done
