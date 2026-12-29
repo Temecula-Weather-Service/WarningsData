@@ -1,0 +1,6 @@
+TEMECULA WEATHER SERVICE
+INDEPENDENT WEATHER WARNINGS
+
+No active warnings.
+
+This is an independent weather information feed, not an official NWS or NOAA warning product.
