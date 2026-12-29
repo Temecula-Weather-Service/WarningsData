@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<warnings xmlns="urn:oasis:names:tc:emergency:cap:1.2" xmlns:cap="urn:oasis:names:tc:emergency:cap:1.2" source="Temecula Weather Service" independent="true" updated="2026-12-29T03:08:27Z"><note>Independent weather information; not an official NWS or NOAA warning product.</note><alert><identifier>TWS-20261229-1798513706</identifier><sender>warnings.temeculaweatherservice.com</sender><sent>2026-12-29T03:08:26Z</sent><status>Actual</status><msgType>Alert</msgType><scope>Public</scope><category>Met</category><event>Winter Storm Warning</event><urgency>Immediate</urgency><severity>Severe</severity><certainty>Observed</certainty><effective>2026-12-29T03:08:26Z</effective><expires>2026-12-29T04:06:29Z</expires><headline>Winter Storm Warning issued by Temecula Weather Service</headline><description>Winter Storm Warning
+<warnings xmlns="urn:oasis:names:tc:emergency:cap:1.2" xmlns:cap="urn:oasis:names:tc:emergency:cap:1.2" source="Temecula Weather Service" independent="true" updated="2026-12-29T03:10:01Z"><note>Independent weather information; not an official NWS or NOAA warning product.</note><alert><identifier>TWS-20261229-1798513706</identifier><sender>warnings.temeculaweatherservice.com</sender><sent>2026-12-29T03:08:26Z</sent><status>Actual</status><msgType>Alert</msgType><scope>Public</scope><category>Met</category><event>Winter Storm Warning</event><urgency>Immediate</urgency><severity>Severe</severity><certainty>Observed</certainty><effective>2026-12-29T03:08:26Z</effective><expires>2026-12-29T04:06:29Z</expires><headline>Winter Storm Warning issued by Temecula Weather Service</headline><description>Winter Storm Warning
 Temecula Weather Service
 December 28, 2026 at 7:08 PM PST
 
@@ -32,4 +32,33 @@ TIME...MOT...LOC [storm time, movement, and location]
 WIND THREAT... [Radar indicated / Observed]
 MAX WIND GUST... [speed] MPH
 
-$$</description><instruction>If you are outdoors, in a mobile home, or in a vehicle, move to the closest substantial shelter and protect yourself from flying debris.</instruction><area><areaDesc>See warning polygon</areaDesc><polygon>33.766783824105325,-117.47003173828125 33.72567542747465,-117.00860595703125 33.620531168007574,-117.03607177734375 33.53357597181746,-117.38214111328125 33.766783824105325,-117.47003173828125</polygon></area></alert></warnings>
+$$</description><instruction>If you are outdoors, in a mobile home, or in a vehicle, move to the closest substantial shelter and protect yourself from flying debris.</instruction><area><areaDesc>See warning polygon</areaDesc><polygon>33.766783824105325,-117.47003173828125 33.72567542747465,-117.00860595703125 33.620531168007574,-117.03607177734375 33.53357597181746,-117.38214111328125 33.766783824105325,-117.47003173828125</polygon></area></alert><alert><identifier>TWS-20261229-1798513800</identifier><sender>warnings.temeculaweatherservice.com</sender><sent>2026-12-29T03:10:00Z</sent><status>Actual</status><msgType>Alert</msgType><scope>Public</scope><category>Met</category><event>Special Marine Warning</event><urgency>Immediate</urgency><severity>Severe</severity><certainty>Observed</certainty><effective>2026-12-29T03:10:00Z</effective><expires>2026-12-29T04:06:29Z</expires><headline>Special Marine Warning issued by Temecula Weather Service</headline><description>Special Marine Warning
+Temecula Weather Service
+December 28, 2026 at 7:10 PM PST
+
+The Temecula Weather Service has issued a
+
+* Special Marine Warning for...
+  [Affected counties, cities, and areas]
+
+* Until 8:06 PM PST on December 28.
+
+* At 7:06 PM PST, a storm was located near [location], moving ENE at 25 mph.
+
+HAZARD... Hail up to 353 inches in diameter.
+
+SOURCE... Radar indicated.
+
+IMPACT... Damage to roofs is expected. Flying debris may be dangerous.
+
+* Locations impacted include...
+  [Cities, towns, neighborhoods, highways, airports, schools, and landmarks]
+
+&amp;&amp;
+
+LAT...LON [polygon coordinates]
+TIME...MOT...LOC [storm time, movement, and location]
+HAIL THREAT... [Radar indicated / Observed]
+MAX HAIL SIZE... [size]
+
+$$</description><instruction /><area><areaDesc>See warning polygon</areaDesc><polygon>33.91506662525482,-117.6595458984375 33.60223209185336,-117.3848876953125 33.93557780123182,-117.170654296875 34.049438790606324,-117.7254638671875 33.91506662525482,-117.6595458984375</polygon></area></alert></warnings>
