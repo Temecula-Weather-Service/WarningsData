@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<warnings xmlns="urn:oasis:names:tc:emergency:cap:1.2" xmlns:cap="urn:oasis:names:tc:emergency:cap:1.2" source="Temecula Weather Service" independent="true" updated="2026-12-29T20:40:28Z"><note>Independent weather information; not an official NWS or NOAA warning product.</note><alert><identifier>TWS-20261229-1798576616</identifier><sender>warnings.temeculaweatherservice.com</sender><sent>2026-12-29T20:36:56Z</sent><status>Actual</status><msgType>Alert</msgType><scope>Public</scope><category>Met</category><event>Severe Thunderstorm Warning</event><urgency>Immediate</urgency><severity>Severe</severity><certainty>Observed</certainty><effective>2026-12-29T20:36:56Z</effective><expires>2026-12-29T21:34:30Z</expires><headline>Severe Thunderstorm Warning issued by Temecula Weather Service</headline><description>Severe Thunderstorm Warning
+<warnings xmlns="urn:oasis:names:tc:emergency:cap:1.2" xmlns:cap="urn:oasis:names:tc:emergency:cap:1.2" source="Temecula Weather Service" independent="true" updated="2026-12-29T20:54:32Z"><note>Independent weather information; not an official NWS or NOAA warning product.</note><alert><identifier>TWS-20261229-1798576616</identifier><sender>warnings.temeculaweatherservice.com</sender><sent>2026-12-29T20:36:56Z</sent><status>Actual</status><msgType>Alert</msgType><scope>Public</scope><category>Met</category><event>Severe Thunderstorm Warning</event><urgency>Immediate</urgency><severity>Severe</severity><certainty>Observed</certainty><effective>2026-12-29T20:36:56Z</effective><expires>2026-12-29T21:34:30Z</expires><headline>Severe Thunderstorm Warning issued by Temecula Weather Service</headline><description>Severe Thunderstorm Warning
 Temecula Weather Service
 December 29, 2026 at 12:36 PM PST
 
@@ -71,4 +71,39 @@ TIME...MOT...LOC [storm time, movement, and location]
 WIND THREAT... [Radar indicated / Observed]
 MAX WIND GUST... [speed] MPH
 
-$$</description><instruction /><area><areaDesc>See warning polygon</areaDesc><polygon>36.87009072812994,-122.44599979248048 36.882723928751446,-122.31347720947267 36.77610012922166,-122.29768436279298 36.76894992417125,-122.4254004272461 36.87009072812994,-122.44599979248048</polygon></area></alert></warnings>
+$$</description><instruction /><area><areaDesc>See warning polygon</areaDesc><polygon>36.87009072812994,-122.44599979248048 36.882723928751446,-122.31347720947267 36.77610012922166,-122.29768436279298 36.76894992417125,-122.4254004272461 36.87009072812994,-122.44599979248048</polygon></area></alert><alert><identifier>TWS-20261229-1798577671</identifier><sender>warnings.temeculaweatherservice.com</sender><sent>2026-12-29T20:54:31Z</sent><status>Actual</status><msgType>Alert</msgType><scope>Public</scope><category>Met</category><event>Special Marine Warning</event><urgency>Immediate</urgency><severity>Severe</severity><certainty>Observed</certainty><effective>2026-12-29T20:54:31Z</effective><expires>2026-12-29T21:52:09Z</expires><headline>Special Marine Warning issued by Temecula Weather Service</headline><description>UNOFFICIAL - not a National Weather Service product
+
+Special Marine Warning
+Temecula Weather Service
+December 29, 2026 at 12:54 PM PST
+
+The Temecula Weather Service has issued a
+
+* Special Marine Warning for...
+  Waters from Pigeon Point to Point Pinos 10-60 NM, Santa Cruz County, Monterey Bay, and Monterey County
+
+* Until 1:52 PM PST on December 29.
+
+* At 12:52 PM PST, a line of storms was located near [location], moving ENE at 25 mph.
+
+HAZARD... Wind gusts of 30 mph and Wind gusts of 20 mph.
+
+SOURCE... Radar indicated and Weather spotters.
+
+IMPACT... Hazardous conditions for small vessels.
+
+* Locations impacted include...
+  the area within the warning polygon
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+People are urged to secure loose objects that could be blown around or damaged by the wind.
+
+&amp;&amp;
+
+LAT...LON 3684 12247 3700 12216 3677 12191 3663 12241
+TIME...MOT...LOC 2052Z, moving ENE at 25 mph, near [location]
+WIND THREAT... Observed
+MAX WIND GUST... 30 MPH
+
+$$</description><instruction>People are urged to secure loose objects that could be blown around or damaged by the wind.</instruction><area><areaDesc>See warning polygon</areaDesc><polygon>36.84426856002233,-122.47106235351563 37.004554307639516,-122.16069858398438 36.76949996361977,-121.90801303710938 36.63186734649064,-122.41475742187501 36.84426856002233,-122.47106235351563</polygon></area></alert></warnings>

@@ -4,8 +4,8 @@
   "metadata": {
     "sender": "Temecula Weather Service",
     "source": "Independent weather information; not an official NWS or NOAA product",
-    "updated": "2026-12-29T20:40:28Z",
-    "activeCount": 2
+    "updated": "2026-12-29T20:54:32Z",
+    "activeCount": 3
   },
   "features": [
     {
@@ -137,6 +137,73 @@
           "location": "off-shore Santa Cruz",
           "movementDirection": "stationary",
           "movementMph": 7
+        },
+        "revision": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "TWS-20261229-1798577671",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -122.47106235351563,
+              36.84426856002233
+            ],
+            [
+              -122.16069858398438,
+              37.004554307639516
+            ],
+            [
+              -121.90801303710938,
+              36.76949996361977
+            ],
+            [
+              -122.41475742187501,
+              36.63186734649064
+            ],
+            [
+              -122.47106235351563,
+              36.84426856002233
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "TWS-20261229-1798577671",
+        "sender": "Temecula Weather Service",
+        "event": "Special Marine Warning",
+        "status": "Actual",
+        "messageType": "Alert",
+        "sent": "2026-12-29T20:54:31Z",
+        "effective": "2026-12-29T20:54:31Z",
+        "expires": "2026-12-29T21:52:09Z",
+        "threat": "Minor",
+        "hazards": [
+          "Wind gusts of 30 mph",
+          "Wind gusts of 20 mph"
+        ],
+        "sources": [
+          "Radar indicated",
+          "Weather spotters"
+        ],
+        "impacts": [
+          "small vessels"
+        ],
+        "actions": [
+          "People are urged to secure loose objects that could be blown around or damaged by the wind."
+        ],
+        "headline": "Special Marine Warning issued by Temecula Weather Service",
+        "description": "UNOFFICIAL - not a National Weather Service product\n\nSpecial Marine Warning\nTemecula Weather Service\nDecember 29, 2026 at 12:54 PM PST\n\nThe Temecula Weather Service has issued a\n\n* Special Marine Warning for...\n  Waters from Pigeon Point to Point Pinos 10-60 NM, Santa Cruz County, Monterey Bay, and Monterey County\n\n* Until 1:52 PM PST on December 29.\n\n* At 12:52 PM PST, a line of storms was located near [location], moving ENE at 25 mph.\n\nHAZARD... Wind gusts of 30 mph and Wind gusts of 20 mph.\n\nSOURCE... Radar indicated and Weather spotters.\n\nIMPACT... Hazardous conditions for small vessels.\n\n* Locations impacted include...\n  the area within the warning polygon\n\nPRECAUTIONARY/PREPAREDNESS ACTIONS...\n\nPeople are urged to secure loose objects that could be blown around or damaged by the wind.\n\n&&\n\nLAT...LON 3684 12247 3700 12216 3677 12191 3663 12241\nTIME...MOT...LOC 2052Z, moving ENE at 25 mph, near [location]\nWIND THREAT... Observed\nMAX WIND GUST... 30 MPH\n\n$$",
+        "instruction": "People are urged to secure loose objects that could be blown around or damaged by the wind.",
+        "areas": [],
+        "storm": {
+          "observedAt": "2026-12-29T20:52:09.706Z",
+          "location": "[location]",
+          "movementDirection": "ENE",
+          "movementMph": 25
         },
         "revision": 1
       }
