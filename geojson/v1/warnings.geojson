@@ -4,8 +4,75 @@
   "metadata": {
     "sender": "Temecula Weather Service",
     "source": "Independent weather information; not an official NWS or NOAA product",
-    "updated": "2026-12-29T22:13:51Z",
-    "activeCount": 0
+    "updated": "2026-12-29T22:26:26Z",
+    "activeCount": 1
   },
-  "features": []
+  "features": [
+    {
+      "type": "Feature",
+      "id": "TWS-20261229-1798583185",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -118.37879880371094,
+              33.54493671026026
+            ],
+            [
+              -118.06156857910156,
+              33.70845553792461
+            ],
+            [
+              -117.28153928222656,
+              33.07784278821215
+            ],
+            [
+              -117.43809445800781,
+              32.930427212094045
+            ],
+            [
+              -118.37879880371094,
+              33.54493671026026
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "TWS-20261229-1798583185",
+        "sender": "Temecula Weather Service",
+        "event": "Special Marine Warning",
+        "status": "Test",
+        "messageType": "Alert",
+        "sent": "2026-12-29T22:26:25Z",
+        "effective": "2026-12-29T22:26:25Z",
+        "expires": "2026-12-29T23:23:41Z",
+        "threat": "None",
+        "hazards": [
+          "Wind gusts of 30 mph",
+          "Wind gusts of 30 mph"
+        ],
+        "sources": [
+          "Radar indicated"
+        ],
+        "impacts": [
+          "Small vessels"
+        ],
+        "actions": [
+          "Move to safe harbor immediately. Gusty winds and higher waves can capsize or damage vessels. Wear a life jacket and stay below deck if possible."
+        ],
+        "headline": "TEST - Special Marine Warning issued by Temecula Weather Service",
+        "description": "UNOFFICIAL - not a National Weather Service product\n\nTHIS IS A TEST. NO ACTION IS REQUIRED.\n\nSpecial Marine Warning\nTemecula Weather Service\nDecember 29, 2026 at 2:26 PM PST\n\nThe Temecula Weather Service has issued a\n\n* Special Marine Warning for...\n  Waters from San Mateo point to the Mexican Border Extending 10 to 60 nm out including San Clemente Island, Inner waters from Point Mugu to San Mateo Pt. CA including Santa Catalina and Anacapa Islands, Orange County, San Diego County, and Coastal Waters from San Mateo Point to the Mexican Border and out to 10 nm\n\n* Until 3:23 PM PST on December 29.\n\n* At 2:23 PM PST, a line of storms was located near Southern California's waters, moving ENE at 22 knots.\n\nHAZARD... Wind gusts of 26 knots and Wind gusts of 26 knots.\n\nSOURCE... Radar indicated.\n\nIMPACT... Hazardous conditions for small vessels.\n\n* Locations impacted include...\n  open waters within the warning polygon\n\nPRECAUTIONARY/PREPAREDNESS ACTIONS...\n\nMove to safe harbor immediately. Gusty winds and higher waves can capsize or damage vessels. Wear a life jacket and stay below deck if possible.\n\n&&\n\nLAT...LON 3354 11838 3371 11806 3308 11728 3293 11744\nTIME...MOT...LOC 2223Z, moving ENE at 22 knots, near Southern California's waters\nWIND THREAT... Radar indicated\nMAX WIND GUST... 26 KT\n\n$$",
+        "instruction": "Move to safe harbor immediately. Gusty winds and higher waves can capsize or damage vessels. Wear a life jacket and stay below deck if possible.",
+        "areas": [],
+        "storm": {
+          "observedAt": "2026-12-29T22:23:42.012Z",
+          "location": "Southern California's waters",
+          "movementDirection": "ENE",
+          "movementMph": 25
+        },
+        "revision": 1
+      }
+    }
+  ]
 }
