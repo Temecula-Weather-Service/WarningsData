@@ -1,0 +1,10 @@
+{
+  "type": "FeatureCollection",
+  "name": "Temecula Weather Service Warnings",
+  "metadata": {
+    "sender": "Temecula Weather Service",
+    "source": "Independent weather information; not an official NWS or NOAA product",
+    "updated": null
+  },
+  "features": []
+}
