@@ -4,82 +4,10 @@
   "metadata": {
     "sender": "Temecula Weather Service",
     "source": "Independent weather information; not an official NWS or NOAA product",
-    "updated": "2026-12-29T21:00:13Z",
-    "activeCount": 2
+    "updated": "2026-12-29T21:34:31Z",
+    "activeCount": 1
   },
   "features": [
-    {
-      "type": "Feature",
-      "id": "TWS-20261229-1798576616",
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              -117.30886142578126,
-              33.45473231474201
-            ],
-            [
-              -116.99849765625001,
-              33.45587807357188
-            ],
-            [
-              -117.05342929687501,
-              33.65843865509672
-            ],
-            [
-              -117.34731357421876,
-              33.66415380295632
-            ],
-            [
-              -117.30886142578126,
-              33.45473231474201
-            ]
-          ]
-        ]
-      },
-      "properties": {
-        "id": "TWS-20261229-1798576616",
-        "sender": "Temecula Weather Service",
-        "event": "Severe Thunderstorm Warning",
-        "status": "Actual",
-        "messageType": "Alert",
-        "sent": "2026-12-29T20:36:56Z",
-        "effective": "2026-12-29T20:36:56Z",
-        "expires": "2026-12-29T21:34:30Z",
-        "threat": "None",
-        "hazards": [
-          "Wind gusts of 67 mph",
-          "Hail up to 3333 inches in diameter",
-          "Possible tornado"
-        ],
-        "sources": [
-          "TEST SOURCE"
-        ],
-        "impacts": [
-          "roofs"
-        ],
-        "actions": [
-          "For your protection move to an interior room on the lowest floor of a sturdy building, away from windows.",
-          "If you are outdoors, in a mobile home, or in a vehicle, move to the closest substantial shelter and protect yourself from flying debris.",
-          "Torrential rainfall may cause localized flash flooding. Do not drive your vehicle through flooded roadways.",
-          "People are urged to secure loose objects that could be blown around or damaged by the wind.",
-          "You should monitor later forecasts and be alert for possible Flood Warnings. Those living in areas prone to flooding should be prepared to take action and move to higher ground should flooding develop.",
-          "You should monitor later forecasts and be alert for possible Severe Thunderstorm Warnings."
-        ],
-        "headline": "Severe Thunderstorm Warning issued by Temecula Weather Service",
-        "description": "Severe Thunderstorm Warning\nTemecula Weather Service\nDecember 29, 2026 at 12:36 PM PST\n\nThe Temecula Weather Service has issued a\n\n* Severe Thunderstorm Warning for...\n  [Affected counties, cities, and areas]\n\n* Until 1:34 PM PST on December 29.\n\n* At 12:34 PM PST, a storm was located near Temecula, CA, moving ENE at 25 mph.\n\nHAZARD... Wind gusts of 67 mph, Hail up to 3333 inches in diameter, and Possible tornado.\n\nSOURCE... TEST SOURCE.\n\nIMPACT... Damage to roofs is expected. Flying debris may be dangerous.\n\n* Locations impacted include...\n  [Cities, towns, neighborhoods, highways, airports, schools, and landmarks]\n\nPRECAUTIONARY/PREPAREDNESS ACTIONS...\n\nFor your protection move to an interior room on the lowest floor of a sturdy building, away from windows.\n\nIf you are outdoors, in a mobile home, or in a vehicle, move to the closest substantial shelter and protect yourself from flying debris.\n\nTorrential rainfall may cause localized flash flooding. Do not drive your vehicle through flooded roadways.\n\nPeople are urged to secure loose objects that could be blown around or damaged by the wind.\n\nYou should monitor later forecasts and be alert for possible Flood Warnings. Those living in areas prone to flooding should be prepared to take action and move to higher ground should flooding develop.\n\nYou should monitor later forecasts and be alert for possible Severe Thunderstorm Warnings.\n\n&&\n\nLAT...LON [polygon coordinates]\nTIME...MOT...LOC [storm time, movement, and location]\nHAIL THREAT... [Radar indicated / Observed]\nMAX HAIL SIZE... [size]\nWIND THREAT... [Radar indicated / Observed]\nMAX WIND GUST... [speed] MPH\n\n$$",
-        "instruction": "For your protection move to an interior room on the lowest floor of a sturdy building, away from windows. If you are outdoors, in a mobile home, or in a vehicle, move to the closest substantial shelter and protect yourself from flying debris. Torrential rainfall may cause localized flash flooding. Do not drive your vehicle through flooded roadways. People are urged to secure loose objects that could be blown around or damaged by the wind. You should monitor later forecasts and be alert for possible Flood Warnings. Those living in areas prone to flooding should be prepared to take action and move to higher ground should flooding develop. You should monitor later forecasts and be alert for possible Severe Thunderstorm Warnings.",
-        "areas": [],
-        "storm": {
-          "observedAt": "2026-12-29T20:34:30.269Z",
-          "location": "Temecula, CA",
-          "movementDirection": "ENE",
-          "movementMph": 25
-        },
-        "revision": 1
-      }
-    },
     {
       "type": "Feature",
       "id": "TWS-20261229-1798577671",
