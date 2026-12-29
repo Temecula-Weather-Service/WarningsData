@@ -4,8 +4,8 @@
   "metadata": {
     "sender": "Temecula Weather Service",
     "source": "Independent weather information; not an official NWS or NOAA product",
-    "updated": "2026-12-29T20:36:57Z",
-    "activeCount": 1
+    "updated": "2026-12-29T20:40:28Z",
+    "activeCount": 2
   },
   "features": [
     {
@@ -76,6 +76,67 @@
           "location": "Temecula, CA",
           "movementDirection": "ENE",
           "movementMph": 25
+        },
+        "revision": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "TWS-20261229-1798576828",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -122.44599979248048,
+              36.87009072812994
+            ],
+            [
+              -122.31347720947267,
+              36.882723928751446
+            ],
+            [
+              -122.29768436279298,
+              36.77610012922166
+            ],
+            [
+              -122.4254004272461,
+              36.76894992417125
+            ],
+            [
+              -122.44599979248048,
+              36.87009072812994
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "TWS-20261229-1798576828",
+        "sender": "Temecula Weather Service",
+        "event": "Special Marine Warning",
+        "status": "Actual",
+        "messageType": "Alert",
+        "sent": "2026-12-29T20:40:28Z",
+        "effective": "2026-12-29T20:40:28Z",
+        "expires": "2026-12-29T21:00:00Z",
+        "threat": "Minor",
+        "hazards": [
+          "Wind gusts of 24 mph"
+        ],
+        "sources": [
+          "Radar indicated"
+        ],
+        "impacts": [],
+        "actions": [],
+        "headline": "Special Marine Warning issued by Temecula Weather Service",
+        "description": "Special Marine Warning\nTemecula Weather Service\nDecember 29, 2026 at 12:40 PM PST\n\nThe Temecula Weather Service has issued a\n\n* Special Marine Warning for...\n  [Affected counties, cities, and areas]\n\n* Until 1:00 PM PST on December 29.\n\n* At 12:34 PM PST, a storm was located near off-shore Santa Cruz, moving stationary at 7 mph.\n\nHAZARD... Wind gusts of 24 mph.\n\nSOURCE... Radar indicated.\n\n* Locations impacted include...\n  [Cities, towns, neighborhoods, highways, airports, schools, and landmarks]\n\n&&\n\nLAT...LON [polygon coordinates]\nTIME...MOT...LOC [storm time, movement, and location]\nWIND THREAT... [Radar indicated / Observed]\nMAX WIND GUST... [speed] MPH\n\n$$",
+        "instruction": "",
+        "areas": [],
+        "storm": {
+          "observedAt": "2026-12-29T20:34:30.269Z",
+          "location": "off-shore Santa Cruz",
+          "movementDirection": "stationary",
+          "movementMph": 7
         },
         "revision": 1
       }
