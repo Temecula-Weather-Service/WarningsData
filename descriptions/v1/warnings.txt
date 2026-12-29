@@ -1,54 +1,6 @@
 TEMECULA WEATHER SERVICE
 INDEPENDENT WEATHER WARNINGS
 
-Special Marine Warning — TEST - Special Marine Warning issued by Temecula Weather Service
-ID: TWS-20261229-1798583185
-Effective: 2026-12-29T22:26:25Z
-Expires: 2026-12-29T23:23:41Z
-
-UNOFFICIAL - not a National Weather Service product
-
-THIS IS A TEST. NO ACTION IS REQUIRED.
-
-Special Marine Warning
-Temecula Weather Service
-December 29, 2026 at 2:26 PM PST
-
-The Temecula Weather Service has issued a
-
-* Special Marine Warning for...
-  Waters from San Mateo point to the Mexican Border Extending 10 to 60 nm out including San Clemente Island, Inner waters from Point Mugu to San Mateo Pt. CA including Santa Catalina and Anacapa Islands, Orange County, San Diego County, and Coastal Waters from San Mateo Point to the Mexican Border and out to 10 nm
-
-* Until 3:23 PM PST on December 29.
-
-* At 2:23 PM PST, a line of storms was located near Southern California's waters, moving ENE at 22 knots.
-
-HAZARD... Wind gusts of 26 knots and Wind gusts of 26 knots.
-
-SOURCE... Radar indicated.
-
-IMPACT... Hazardous conditions for small vessels.
-
-* Locations impacted include...
-  open waters within the warning polygon
-
-PRECAUTIONARY/PREPAREDNESS ACTIONS...
-
-Move to safe harbor immediately. Gusty winds and higher waves can capsize or damage vessels. Wear a life jacket and stay below deck if possible.
-
-&&
-
-LAT...LON 3354 11838 3371 11806 3308 11728 3293 11744
-TIME...MOT...LOC 2223Z, moving ENE at 22 knots, near Southern California's waters
-WIND THREAT... Radar indicated
-MAX WIND GUST... 26 KT
-
-$$
-
-INSTRUCTIONS
-Move to safe harbor immediately. Gusty winds and higher waves can capsize or damage vessels. Wear a life jacket and stay below deck if possible.
-
------
-
+No active warnings.
 
 This is an independent weather information feed, not an official NWS or NOAA warning product.
