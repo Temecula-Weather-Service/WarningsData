@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<warnings xmlns="urn:oasis:names:tc:emergency:cap:1.2" xmlns:cap="urn:oasis:names:tc:emergency:cap:1.2" source="Temecula Weather Service" independent="true" updated="2026-12-30T00:06:38Z"><note>Independent weather information; not an official NWS or NOAA warning product.</note><alert><identifier>TWS-20261229-1798587543</identifier><sender>warnings.temeculaweatherservice.com</sender><sent>2026-12-29T23:39:03Z</sent><status>Actual</status><msgType>Alert</msgType><scope>Public</scope><category>Met</category><event>Special Marine Warning</event><urgency>Immediate</urgency><severity>Severe</severity><certainty>Observed</certainty><effective>2026-12-29T23:39:03Z</effective><expires>2026-12-30T00:27:44Z</expires><headline>Special Marine Warning issued by Temecula Weather Service</headline><description>UNOFFICIAL - not a National Weather Service product
+<warnings xmlns="urn:oasis:names:tc:emergency:cap:1.2" xmlns:cap="urn:oasis:names:tc:emergency:cap:1.2" source="Temecula Weather Service" independent="true" updated="2026-12-30T00:19:22Z"><note>Independent weather information; not an official NWS or NOAA warning product.</note><alert><identifier>TWS-20261229-1798587543</identifier><sender>warnings.temeculaweatherservice.com</sender><sent>2026-12-29T23:39:03Z</sent><status>Actual</status><msgType>Alert</msgType><scope>Public</scope><category>Met</category><event>Special Marine Warning</event><urgency>Immediate</urgency><severity>Severe</severity><certainty>Observed</certainty><effective>2026-12-29T23:39:03Z</effective><expires>2026-12-30T00:27:44Z</expires><headline>Special Marine Warning issued by Temecula Weather Service</headline><description>UNOFFICIAL - not a National Weather Service product
 
 Special Marine Warning
 Temecula Weather Service
@@ -71,4 +71,39 @@ TIME...MOT...LOC 2356Z, moving ENE at 48 knots, near [location]
 WIND THREAT... Radar indicated
 MAX WIND GUST... 35 KT
 
-$$</description><instruction>Move to safe harbor immediately. Gusty winds and higher waves can capsize or damage vessels. Wear a life jacket and stay below deck if possible.</instruction><area><areaDesc>See warning polygon</areaDesc><polygon>37.36778350176347,-123.82135074462892 37.16231402093887,-122.95892398681642 37.81637498805808,-122.52874057617188 38.26953507308498,-123.00389926757813 37.36778350176347,-123.82135074462892</polygon></area></alert></warnings>
+$$</description><instruction>Move to safe harbor immediately. Gusty winds and higher waves can capsize or damage vessels. Wear a life jacket and stay below deck if possible.</instruction><area><areaDesc>See warning polygon</areaDesc><polygon>37.36778350176347,-123.82135074462892 37.16231402093887,-122.95892398681642 37.81637498805808,-122.52874057617188 38.26953507308498,-123.00389926757813 37.36778350176347,-123.82135074462892</polygon></area></alert><alert><identifier>TWS-20261230-1798589962</identifier><sender>warnings.temeculaweatherservice.com</sender><sent>2026-12-30T00:19:22Z</sent><status>Actual</status><msgType>Alert</msgType><scope>Public</scope><category>Met</category><event>Wind Advisory</event><urgency>Immediate</urgency><severity>Severe</severity><certainty>Observed</certainty><effective>2026-12-30T00:19:22Z</effective><expires>2026-12-30T02:16:58Z</expires><headline>Wind Advisory issued by Temecula Weather Service</headline><description>UNOFFICIAL - not a National Weather Service product
+
+Wind Advisory
+Temecula Weather Service
+December 29, 2026 at 4:19 PM PST
+
+The Temecula Weather Service has issued a
+
+* Wind Advisory for...
+  San Bernardino County, Riverside County, Ventura County, and Kern County
+
+* Until 6:16 PM PST on December 29.
+
+* At 4:15 PM PST, a weather event was located near [location], moving ENE at 25 mph.
+
+HAZARD... Wind gusts of 20 mph.
+
+SOURCE... METAR indicated.
+
+IMPACT... Damage to trees is expected. Flying debris may be dangerous.
+
+* Locations impacted include...
+  San Bernardino, Lancaster, and Victorville
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+People are urged to secure loose objects that could be blown around or damaged by the wind.
+
+&amp;&amp;
+
+LAT...LON 3439 11590 3381 11628 3433 11892 3492 11891
+TIME...MOT...LOC 0015Z, moving ENE at 25 mph, near [location]
+WIND THREAT... Radar indicated
+MAX WIND GUST... 20 MPH
+
+$$</description><instruction>People are urged to secure loose objects that could be blown around or damaged by the wind.</instruction><area><areaDesc>See warning polygon</areaDesc><polygon>34.38801444041031,-115.89711826171875 33.81489629711454,-116.28163974609376 34.33359917625834,-118.91835849609376 34.91670693788175,-118.91286533203126 34.38801444041031,-115.89711826171875</polygon></area></alert></warnings>

@@ -1,6 +1,53 @@
 TEMECULA WEATHER SERVICE
 INDEPENDENT WEATHER WARNINGS
 
+Wind Advisory — Wind Advisory issued by Temecula Weather Service
+ID: TWS-20261230-1798589962
+Effective: 2026-12-30T00:19:22Z
+Expires: 2026-12-30T02:16:58Z
+
+UNOFFICIAL - not a National Weather Service product
+
+Wind Advisory
+Temecula Weather Service
+December 29, 2026 at 4:19 PM PST
+
+The Temecula Weather Service has issued a
+
+* Wind Advisory for...
+  San Bernardino County, Riverside County, Ventura County, and Kern County
+
+* Until 6:16 PM PST on December 29.
+
+* At 4:15 PM PST, a weather event was located near [location], moving ENE at 25 mph.
+
+HAZARD... Wind gusts of 20 mph.
+
+SOURCE... METAR indicated.
+
+IMPACT... Damage to trees is expected. Flying debris may be dangerous.
+
+* Locations impacted include...
+  San Bernardino, Lancaster, and Victorville
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+People are urged to secure loose objects that could be blown around or damaged by the wind.
+
+&&
+
+LAT...LON 3439 11590 3381 11628 3433 11892 3492 11891
+TIME...MOT...LOC 0015Z, moving ENE at 25 mph, near [location]
+WIND THREAT... Radar indicated
+MAX WIND GUST... 20 MPH
+
+$$
+
+INSTRUCTIONS
+People are urged to secure loose objects that could be blown around or damaged by the wind.
+
+-----
+
 Special Marine Warning — TEST - Special Marine Warning issued by Temecula Weather Service
 ID: TWS-20261230-1798589198
 Effective: 2026-12-30T00:06:38Z
