@@ -97,52 +97,6 @@ Move to safe harbor immediately. Gusty winds and higher waves can capsize or dam
 
 -----
 
-Special Marine Warning — Special Marine Warning issued by Temecula Weather Service
-ID: TWS-20261229-1798587543
-Effective: 2026-12-29T23:39:03Z
-Expires: 2026-12-30T00:27:44Z
-
-UNOFFICIAL - not a National Weather Service product
-
-Special Marine Warning
-Temecula Weather Service
-December 29, 2026 at 3:39 PM PST
-
-The Temecula Weather Service has issued a
-
-* Special Marine Warning for...
-  Waters from Point Arena to Point Reyes 10-60 NM, Coastal Waters from Point Arena to Point Reyes California out to 10 nm, Sonoma County, Marin County, and Waters from Point Reyes to Pigeon Point 10-60 NM
-
-* Until 4:27 PM PST on December 29.
-
-* At 3:27 PM PST, a line of storms was located near [location], moving ESE at 48 knots.
-
-HAZARD... Wind gusts of 35 knots.
-
-SOURCE... Radar indicated.
-
-IMPACT... Hazardous conditions for small vessels.
-
-* Locations impacted include...
-  open waters within the warning polygon
-
-PRECAUTIONARY/PREPAREDNESS ACTIONS...
-
-Move to safe harbor immediately. Gusty winds and higher waves can capsize or damage vessels. Wear a life jacket and stay below deck if possible.
-
-&&
-
-LAT...LON 3868 12345 3828 12300 3738 12384 3771 12439
-TIME...MOT...LOC 2327Z, moving ESE at 48 knots, near [location]
-WIND THREAT... Radar indicated
-MAX WIND GUST... 35 KT
-
-$$
-
-INSTRUCTIONS
-Move to safe harbor immediately. Gusty winds and higher waves can capsize or damage vessels. Wear a life jacket and stay below deck if possible.
-
------
 
 
 This is an independent weather information feed, not an official NWS or NOAA warning product.
