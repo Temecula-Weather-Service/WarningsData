@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<warnings xmlns="urn:oasis:names:tc:emergency:cap:1.2" xmlns:cap="urn:oasis:names:tc:emergency:cap:1.2" source="Temecula Weather Service" independent="true" updated="2026-12-29T23:39:04Z"><note>Independent weather information; not an official NWS or NOAA warning product.</note><alert><identifier>TWS-20261229-1798587543</identifier><sender>warnings.temeculaweatherservice.com</sender><sent>2026-12-29T23:39:03Z</sent><status>Actual</status><msgType>Alert</msgType><scope>Public</scope><category>Met</category><event>Special Marine Warning</event><urgency>Immediate</urgency><severity>Severe</severity><certainty>Observed</certainty><effective>2026-12-29T23:39:03Z</effective><expires>2026-12-30T00:27:44Z</expires><headline>Special Marine Warning issued by Temecula Weather Service</headline><description>UNOFFICIAL - not a National Weather Service product
+<warnings xmlns="urn:oasis:names:tc:emergency:cap:1.2" xmlns:cap="urn:oasis:names:tc:emergency:cap:1.2" source="Temecula Weather Service" independent="true" updated="2026-12-30T00:06:38Z"><note>Independent weather information; not an official NWS or NOAA warning product.</note><alert><identifier>TWS-20261229-1798587543</identifier><sender>warnings.temeculaweatherservice.com</sender><sent>2026-12-29T23:39:03Z</sent><status>Actual</status><msgType>Alert</msgType><scope>Public</scope><category>Met</category><event>Special Marine Warning</event><urgency>Immediate</urgency><severity>Severe</severity><certainty>Observed</certainty><effective>2026-12-29T23:39:03Z</effective><expires>2026-12-30T00:27:44Z</expires><headline>Special Marine Warning issued by Temecula Weather Service</headline><description>UNOFFICIAL - not a National Weather Service product
 
 Special Marine Warning
 Temecula Weather Service
@@ -34,4 +34,41 @@ TIME...MOT...LOC 2327Z, moving ESE at 48 knots, near [location]
 WIND THREAT... Radar indicated
 MAX WIND GUST... 35 KT
 
-$$</description><instruction>Move to safe harbor immediately. Gusty winds and higher waves can capsize or damage vessels. Wear a life jacket and stay below deck if possible.</instruction><area><areaDesc>See warning polygon</areaDesc><polygon>38.67835410856393,-123.44609897460938 38.27842950304305,-122.99840610351563 37.37815138255238,-123.84435336914063 37.70699322666303,-124.38543002929688 38.67835410856393,-123.44609897460938</polygon></area></alert></warnings>
+$$</description><instruction>Move to safe harbor immediately. Gusty winds and higher waves can capsize or damage vessels. Wear a life jacket and stay below deck if possible.</instruction><area><areaDesc>See warning polygon</areaDesc><polygon>38.67835410856393,-123.44609897460938 38.27842950304305,-122.99840610351563 37.37815138255238,-123.84435336914063 37.70699322666303,-124.38543002929688 38.67835410856393,-123.44609897460938</polygon></area></alert><alert><identifier>TWS-20261230-1798589198</identifier><sender>warnings.temeculaweatherservice.com</sender><sent>2026-12-30T00:06:38Z</sent><status>Test</status><msgType>Alert</msgType><scope>Public</scope><category>Met</category><event>Special Marine Warning</event><urgency>Immediate</urgency><severity>Severe</severity><certainty>Observed</certainty><effective>2026-12-30T00:06:38Z</effective><expires>2026-12-30T01:30:00Z</expires><headline>TEST - Special Marine Warning issued by Temecula Weather Service</headline><description>UNOFFICIAL - not a National Weather Service product
+
+THIS IS A TEST. NO ACTION IS REQUIRED.
+
+Special Marine Warning
+Temecula Weather Service
+December 29, 2026 at 4:06 PM PST
+
+The Temecula Weather Service has issued a
+
+* Special Marine Warning for...
+  Waters from Point Reyes to Pigeon Point 10-60 NM, Waters from Pigeon Point to Point Pinos 10-60 NM, Marin County, and Coastal Waters from Point Arena to Point Reyes California out to 10 nm
+
+* Until 5:30 PM PST on December 29.
+
+* At 3:56 PM PST, a line of storms was located near [location], moving ENE at 48 knots.
+
+HAZARD... Wind gusts of 35 knots.
+
+SOURCE... Radar indicated.
+
+IMPACT... Hazardous conditions for small vessels.
+
+* Locations impacted include...
+  open waters within the warning polygon
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+Move to safe harbor immediately. Gusty winds and higher waves can capsize or damage vessels. Wear a life jacket and stay below deck if possible.
+
+&amp;&amp;
+
+LAT...LON 3737 12382 3716 12296 3782 12253 3827 12300
+TIME...MOT...LOC 2356Z, moving ENE at 48 knots, near [location]
+WIND THREAT... Radar indicated
+MAX WIND GUST... 35 KT
+
+$$</description><instruction>Move to safe harbor immediately. Gusty winds and higher waves can capsize or damage vessels. Wear a life jacket and stay below deck if possible.</instruction><area><areaDesc>See warning polygon</areaDesc><polygon>37.36778350176347,-123.82135074462892 37.16231402093887,-122.95892398681642 37.81637498805808,-122.52874057617188 38.26953507308498,-123.00389926757813 37.36778350176347,-123.82135074462892</polygon></area></alert></warnings>

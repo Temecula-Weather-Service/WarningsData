@@ -1,6 +1,55 @@
 TEMECULA WEATHER SERVICE
 INDEPENDENT WEATHER WARNINGS
 
+Special Marine Warning — TEST - Special Marine Warning issued by Temecula Weather Service
+ID: TWS-20261230-1798589198
+Effective: 2026-12-30T00:06:38Z
+Expires: 2026-12-30T01:30:00Z
+
+UNOFFICIAL - not a National Weather Service product
+
+THIS IS A TEST. NO ACTION IS REQUIRED.
+
+Special Marine Warning
+Temecula Weather Service
+December 29, 2026 at 4:06 PM PST
+
+The Temecula Weather Service has issued a
+
+* Special Marine Warning for...
+  Waters from Point Reyes to Pigeon Point 10-60 NM, Waters from Pigeon Point to Point Pinos 10-60 NM, Marin County, and Coastal Waters from Point Arena to Point Reyes California out to 10 nm
+
+* Until 5:30 PM PST on December 29.
+
+* At 3:56 PM PST, a line of storms was located near [location], moving ENE at 48 knots.
+
+HAZARD... Wind gusts of 35 knots.
+
+SOURCE... Radar indicated.
+
+IMPACT... Hazardous conditions for small vessels.
+
+* Locations impacted include...
+  open waters within the warning polygon
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+Move to safe harbor immediately. Gusty winds and higher waves can capsize or damage vessels. Wear a life jacket and stay below deck if possible.
+
+&&
+
+LAT...LON 3737 12382 3716 12296 3782 12253 3827 12300
+TIME...MOT...LOC 2356Z, moving ENE at 48 knots, near [location]
+WIND THREAT... Radar indicated
+MAX WIND GUST... 35 KT
+
+$$
+
+INSTRUCTIONS
+Move to safe harbor immediately. Gusty winds and higher waves can capsize or damage vessels. Wear a life jacket and stay below deck if possible.
+
+-----
+
 Special Marine Warning — Special Marine Warning issued by Temecula Weather Service
 ID: TWS-20261229-1798587543
 Effective: 2026-12-29T23:39:03Z
