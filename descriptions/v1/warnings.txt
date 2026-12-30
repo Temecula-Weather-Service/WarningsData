@@ -1,54 +1,6 @@
 TEMECULA WEATHER SERVICE
 INDEPENDENT WEATHER WARNINGS
 
-Special Weather Statement — Special Weather Statement issued by Temecula Weather Service
-ID: TWS-20261230-1798591781
-Effective: 2026-12-30T00:49:41Z
-Expires: 2026-12-30T02:17:45Z
-
-UNOFFICIAL - not a National Weather Service product
-
-Special Weather Statement
-Temecula Weather Service
-December 29, 2026 at 4:49 PM PST
-
-The Temecula Weather Service has issued a
-
-* Special Weather Statement for...
-  Sonoma County, Marin County, Solano County, and Lake County
-
-* Until 6:17 PM PST on December 29.
-
-* At 4:44 PM PST, a line of storms was located near Tomales, moving ENE at 56 mph.
-
-HAZARD... Wind gusts of 50 mph and Hail up to 0.25 inches in diameter.
-
-SOURCE... Radar indicated.
-
-IMPACT... Damage to roofs, siding, and trees is expected. Flying debris may be dangerous.
-
-* Locations impacted include...
-  Santa Rosa and Vallejo
-
-PRECAUTIONARY/PREPAREDNESS ACTIONS...
-
-People are urged to secure loose objects that could be blown around or damaged by the wind.
-
-&&
-
-LAT...LON 3846 12313 3786 12256 3815 12194 3885 12241
-TIME...MOT...LOC 0044Z, moving ENE at 56 mph, near Tomales
-HAIL THREAT... Radar indicated
-MAX HAIL SIZE... 0.25 inches
-WIND THREAT... Radar indicated
-MAX WIND GUST... 50 MPH
-
-$$
-
-INSTRUCTIONS
-People are urged to secure loose objects that could be blown around or damaged by the wind.
-
------
-
+No active warnings.
 
 This is an independent weather information feed, not an official NWS or NOAA warning product.
