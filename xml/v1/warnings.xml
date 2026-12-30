@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<warnings xmlns="urn:oasis:names:tc:emergency:cap:1.2" xmlns:cap="urn:oasis:names:tc:emergency:cap:1.2" source="Temecula Weather Service" independent="true" updated="2026-12-30T00:28:06Z"><note>Independent weather information; not an official NWS or NOAA warning product.</note><alert><identifier>TWS-20261230-1798589198</identifier><sender>warnings.temeculaweatherservice.com</sender><sent>2026-12-30T00:06:38Z</sent><status>Test</status><msgType>Alert</msgType><scope>Public</scope><category>Met</category><event>Special Marine Warning</event><urgency>Immediate</urgency><severity>Severe</severity><certainty>Observed</certainty><effective>2026-12-30T00:06:38Z</effective><expires>2026-12-30T01:30:00Z</expires><headline>TEST - Special Marine Warning issued by Temecula Weather Service</headline><description>UNOFFICIAL - not a National Weather Service product
+<warnings xmlns="urn:oasis:names:tc:emergency:cap:1.2" xmlns:cap="urn:oasis:names:tc:emergency:cap:1.2" source="Temecula Weather Service" independent="true" updated="2026-12-30T00:49:42Z"><note>Independent weather information; not an official NWS or NOAA warning product.</note><alert><identifier>TWS-20261230-1798589198</identifier><sender>warnings.temeculaweatherservice.com</sender><sent>2026-12-30T00:06:38Z</sent><status>Test</status><msgType>Alert</msgType><scope>Public</scope><category>Met</category><event>Special Marine Warning</event><urgency>Immediate</urgency><severity>Severe</severity><certainty>Observed</certainty><effective>2026-12-30T00:06:38Z</effective><expires>2026-12-30T01:30:00Z</expires><headline>TEST - Special Marine Warning issued by Temecula Weather Service</headline><description>UNOFFICIAL - not a National Weather Service product
 
 THIS IS A TEST. NO ACTION IS REQUIRED.
 
@@ -71,4 +71,41 @@ TIME...MOT...LOC 0015Z, moving ENE at 25 mph, near [location]
 WIND THREAT... Radar indicated
 MAX WIND GUST... 20 MPH
 
-$$</description><instruction>People are urged to secure loose objects that could be blown around or damaged by the wind.</instruction><area><areaDesc>See warning polygon</areaDesc><polygon>34.38801444041031,-115.89711826171875 33.81489629711454,-116.28163974609376 34.33359917625834,-118.91835849609376 34.91670693788175,-118.91286533203126 34.38801444041031,-115.89711826171875</polygon></area></alert></warnings>
+$$</description><instruction>People are urged to secure loose objects that could be blown around or damaged by the wind.</instruction><area><areaDesc>See warning polygon</areaDesc><polygon>34.38801444041031,-115.89711826171875 33.81489629711454,-116.28163974609376 34.33359917625834,-118.91835849609376 34.91670693788175,-118.91286533203126 34.38801444041031,-115.89711826171875</polygon></area></alert><alert><identifier>TWS-20261230-1798591781</identifier><sender>warnings.temeculaweatherservice.com</sender><sent>2026-12-30T00:49:41Z</sent><status>Actual</status><msgType>Alert</msgType><scope>Public</scope><category>Met</category><event>Special Weather Statement</event><urgency>Immediate</urgency><severity>Severe</severity><certainty>Observed</certainty><effective>2026-12-30T00:49:41Z</effective><expires>2026-12-30T02:17:45Z</expires><headline>Special Weather Statement issued by Temecula Weather Service</headline><description>UNOFFICIAL - not a National Weather Service product
+
+Special Weather Statement
+Temecula Weather Service
+December 29, 2026 at 4:49 PM PST
+
+The Temecula Weather Service has issued a
+
+* Special Weather Statement for...
+  Sonoma County, Marin County, Solano County, and Lake County
+
+* Until 6:17 PM PST on December 29.
+
+* At 4:44 PM PST, a line of storms was located near Tomales, moving ENE at 56 mph.
+
+HAZARD... Wind gusts of 50 mph and Hail up to 0.25 inches in diameter.
+
+SOURCE... Radar indicated.
+
+IMPACT... Damage to roofs, siding, and trees is expected. Flying debris may be dangerous.
+
+* Locations impacted include...
+  Santa Rosa and Vallejo
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+People are urged to secure loose objects that could be blown around or damaged by the wind.
+
+&amp;&amp;
+
+LAT...LON 3846 12313 3786 12256 3815 12194 3885 12241
+TIME...MOT...LOC 0044Z, moving ENE at 56 mph, near Tomales
+HAIL THREAT... Radar indicated
+MAX HAIL SIZE... 0.25 inches
+WIND THREAT... Radar indicated
+MAX WIND GUST... 50 MPH
+
+$$</description><instruction>People are urged to secure loose objects that could be blown around or damaged by the wind.</instruction><area><areaDesc>See warning polygon</areaDesc><polygon>38.45555150297883,-123.13264530029298 37.85731755148346,-122.56135623779298 38.149488672827445,-121.94337528076173 38.84593825765836,-122.41029422607423 38.45555150297883,-123.13264530029298</polygon></area></alert></warnings>
