@@ -51,5 +51,4 @@ People are urged to secure loose objects that could be blown around or damaged b
 -----
 
 
-
 This is an independent weather information feed, not an official NWS or NOAA warning product.
