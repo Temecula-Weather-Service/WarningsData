@@ -2,6 +2,48 @@ TEMECULA WEATHER SERVICE
 INDEPENDENT WEATHER WARNINGS
 
 Severe Thunderstorm Watch — Severe Thunderstorm Watch issued by Temecula Weather Service
+ID: TWS-20261230-1798653275
+Effective: 2027-01-01T11:00:00Z
+Expires: 2027-01-02T02:30:00Z
+
+UNOFFICIAL - not a National Weather Service product
+
+Severe Thunderstorm Watch
+Temecula Weather Service
+December 30, 2026 at 9:54 AM PST
+
+The Temecula Weather Service has issued a
+
+* Severe Thunderstorm Watch for...
+  San Diego County, San Bernardino County, and Los Angeles County
+
+* Start (PT) 3:00 AM PST on January 1.
+
+* Until 6:30 PM PST on January 1.
+
+HAZARD... Conditions are favorable for the development of severe weather on 01/01/2027, including tornadoes, large hail, and damaging winds, in and close to the watch area. While severe weather may not be imminent, persons should remain alert for rapidly changing weather conditions, and listen to later statements and possible warnings. Listen to the NWS for forecasts and verifications, as this forecast is unofficial..
+
+SOURCE... Models indicated.
+
+* Locations impacted include...
+  Los Angeles, Irvine, San Diego, San Bernardino, Oceanside, Riverside, National City, and Pasadena
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+You should monitor later forecasts and be alert for possible Severe Thunderstorm Warnings.
+
+&&
+
+LAT...LON 3253 11715 3259 11651 3415 11694 3439 11858
+
+$$
+
+INSTRUCTIONS
+You should monitor later forecasts and be alert for possible Severe Thunderstorm Warnings.
+
+-----
+
+Severe Thunderstorm Watch — Severe Thunderstorm Watch issued by Temecula Weather Service
 ID: TWS-20261230-1798600232
 Effective: 2027-01-01T12:00:00Z
 Expires: 2027-01-02T00:00:00Z
