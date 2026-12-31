@@ -4,8 +4,8 @@
   "metadata": {
     "sender": "Temecula Weather Service",
     "source": "Independent weather information; not an official NWS or NOAA product",
-    "updated": "2026-12-31T00:39:01Z",
-    "activeCount": 3
+    "updated": "2026-12-31T01:15:00Z",
+    "activeCount": 2
   },
   "features": [
     {
@@ -119,73 +119,6 @@
         "description": "UNOFFICIAL - not a National Weather Service product\n\nSevere Thunderstorm Watch\nTemecula Weather Service\nDecember 30, 2026 at 9:54 AM PST\n\nThe Temecula Weather Service has issued a\n\n* Severe Thunderstorm Watch for...\n  San Diego County, San Bernardino County, and Los Angeles County\n\n* Start (PT) 3:00 AM PST on January 1.\n\n* Until 6:30 PM PST on January 1.\n\nHAZARD... Conditions are favorable for the development of severe weather on 01/01/2027, including tornadoes, large hail, and damaging winds, in and close to the watch area. While severe weather may not be imminent, persons should remain alert for rapidly changing weather conditions, and listen to later statements and possible warnings. Listen to the NWS for forecasts and verifications, as this forecast is unofficial..\n\nSOURCE... Models indicated.\n\n* Locations impacted include...\n  Los Angeles, Irvine, San Diego, San Bernardino, Oceanside, Riverside, National City, and Pasadena\n\nPRECAUTIONARY/PREPAREDNESS ACTIONS...\n\nYou should monitor later forecasts and be alert for possible Severe Thunderstorm Warnings.\n\n&&\n\nLAT...LON 3253 11715 3259 11651 3415 11694 3439 11858\n\n$$",
         "instruction": "You should monitor later forecasts and be alert for possible Severe Thunderstorm Warnings.",
         "areas": [],
-        "revision": 1
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "TWS-20261231-1798677540",
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              -124.435022265625,
-              42.33028233505008
-            ],
-            [
-              -125.028283984375,
-              40.044602015520006
-            ],
-            [
-              -127.181604296875,
-              39.98149396929438
-            ],
-            [
-              -125.9895876953125,
-              42.4600988128032
-            ],
-            [
-              -124.435022265625,
-              42.33028233505008
-            ]
-          ]
-        ]
-      },
-      "properties": {
-        "id": "TWS-20261231-1798677540",
-        "sender": "Temecula Weather Service",
-        "event": "Special Marine Warning",
-        "status": "Actual",
-        "messageType": "Alert",
-        "sent": "2026-12-31T00:39:00Z",
-        "effective": "2026-12-31T00:39:00Z",
-        "expires": "2026-12-31T01:15:00Z",
-        "threat": "Minor",
-        "hazards": [
-          "Hail up to 0.25 inches in diameter",
-          "Dangerous cloud-to-surface lightning",
-          "Wind gusts of 39 mph"
-        ],
-        "sources": [
-          "Radar indicated"
-        ],
-        "impacts": [
-          "small vessels"
-        ],
-        "actions": [
-          "Move to safe harbor immediately. Gusty winds and higher waves can capsize or damage vessels. Wear a life jacket and stay below deck if possible."
-        ],
-        "headline": "Special Marine Warning issued by Temecula Weather Service",
-        "description": "UNOFFICIAL - not a National Weather Service product\n\nSpecial Marine Warning\nTemecula Weather Service\nDecember 30, 2026 at 4:39 PM PST\n\nThe Temecula Weather Service has issued a\n\n* Special Marine Warning for...\n  Coastal waters from Cape Blanco OR to Pt. St. George CA out 10 nm, Curry County, and Waters from Cape Mendocino to Pt. Arena CA from 10 to 60 nm\n\n* Start (PT) 4:39 PM PST on December 30.\n\n* Until 5:15 PM PST on December 30.\n\n* At 1:19 PM PST, a cluster of storms was located near [location], moving ENE at 22 knots.\n\nHAZARD... Hail up to 0.25 inches in diameter, Dangerous cloud-to-surface lightning, and Wind gusts of 34 knots.\n\nSOURCE... Radar indicated.\n\nIMPACT... Hazardous conditions for small vessels.\n\n* Locations impacted include...\n  open waters within the warning polygon\n\nPRECAUTIONARY/PREPAREDNESS ACTIONS...\n\nMove to safe harbor immediately. Gusty winds and higher waves can capsize or damage vessels. Wear a life jacket and stay below deck if possible.\n\n&&\n\nLAT...LON 4233 12444 4004 12503 3998 12718 4246 12599\nTIME...MOT...LOC 2119Z, moving ENE at 22 knots, near [location]\nHAIL THREAT... Radar indicated\nMAX HAIL SIZE... 0.25 inches\nWIND THREAT... Radar indicated\nMAX WIND GUST... 34 KT\n\n$$",
-        "instruction": "Move to safe harbor immediately. Gusty winds and higher waves can capsize or damage vessels. Wear a life jacket and stay below deck if possible.",
-        "areas": [],
-        "storm": {
-          "observedAt": "2026-12-30T21:19:00.802Z",
-          "location": "[location]",
-          "movementDirection": "ENE",
-          "movementMph": 25
-        },
         "revision": 1
       }
     }

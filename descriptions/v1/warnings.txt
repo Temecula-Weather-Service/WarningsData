@@ -1,57 +1,6 @@
 TEMECULA WEATHER SERVICE
 INDEPENDENT WEATHER WARNINGS
 
-Special Marine Warning — Special Marine Warning issued by Temecula Weather Service
-ID: TWS-20261231-1798677540
-Effective: 2026-12-31T00:39:00Z
-Expires: 2026-12-31T01:15:00Z
-
-UNOFFICIAL - not a National Weather Service product
-
-Special Marine Warning
-Temecula Weather Service
-December 30, 2026 at 4:39 PM PST
-
-The Temecula Weather Service has issued a
-
-* Special Marine Warning for...
-  Coastal waters from Cape Blanco OR to Pt. St. George CA out 10 nm, Curry County, and Waters from Cape Mendocino to Pt. Arena CA from 10 to 60 nm
-
-* Start (PT) 4:39 PM PST on December 30.
-
-* Until 5:15 PM PST on December 30.
-
-* At 1:19 PM PST, a cluster of storms was located near [location], moving ENE at 22 knots.
-
-HAZARD... Hail up to 0.25 inches in diameter, Dangerous cloud-to-surface lightning, and Wind gusts of 34 knots.
-
-SOURCE... Radar indicated.
-
-IMPACT... Hazardous conditions for small vessels.
-
-* Locations impacted include...
-  open waters within the warning polygon
-
-PRECAUTIONARY/PREPAREDNESS ACTIONS...
-
-Move to safe harbor immediately. Gusty winds and higher waves can capsize or damage vessels. Wear a life jacket and stay below deck if possible.
-
-&&
-
-LAT...LON 4233 12444 4004 12503 3998 12718 4246 12599
-TIME...MOT...LOC 2119Z, moving ENE at 22 knots, near [location]
-HAIL THREAT... Radar indicated
-MAX HAIL SIZE... 0.25 inches
-WIND THREAT... Radar indicated
-MAX WIND GUST... 34 KT
-
-$$
-
-INSTRUCTIONS
-Move to safe harbor immediately. Gusty winds and higher waves can capsize or damage vessels. Wear a life jacket and stay below deck if possible.
-
------
-
 Severe Thunderstorm Watch — Severe Thunderstorm Watch issued by Temecula Weather Service
 ID: TWS-20261230-1798653275
 Effective: 2027-01-01T11:00:00Z
