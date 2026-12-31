@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<warnings xmlns="urn:oasis:names:tc:emergency:cap:1.2" xmlns:cap="urn:oasis:names:tc:emergency:cap:1.2" source="Temecula Weather Service" independent="true" updated="2026-12-31T05:04:06Z"><note>Independent weather information; not an official NWS or NOAA warning product.</note><alert><identifier>TWS-20261230-1798600232</identifier><sender>warnings.temeculaweatherservice.com</sender><sent>2026-12-30T03:10:32Z</sent><status>Actual</status><msgType>Alert</msgType><scope>Public</scope><category>Met</category><event>Severe Thunderstorm Watch</event><urgency>Immediate</urgency><severity>Severe</severity><certainty>Observed</certainty><effective>2027-01-01T12:00:00Z</effective><expires>2027-01-02T00:00:00Z</expires><headline>Severe Thunderstorm Watch issued by Temecula Weather Service</headline><description>UNOFFICIAL - not a National Weather Service product
+<warnings xmlns="urn:oasis:names:tc:emergency:cap:1.2" xmlns:cap="urn:oasis:names:tc:emergency:cap:1.2" source="Temecula Weather Service" independent="true" updated="2026-12-31T06:31:57Z"><note>Independent weather information; not an official NWS or NOAA warning product.</note><alert><identifier>TWS-20261230-1798600232</identifier><sender>warnings.temeculaweatherservice.com</sender><sent>2026-12-30T03:10:32Z</sent><status>Actual</status><msgType>Alert</msgType><scope>Public</scope><category>Met</category><event>Severe Thunderstorm Watch</event><urgency>Immediate</urgency><severity>Severe</severity><certainty>Observed</certainty><effective>2027-01-01T12:00:00Z</effective><expires>2027-01-02T00:00:00Z</expires><headline>Severe Thunderstorm Watch issued by Temecula Weather Service</headline><description>UNOFFICIAL - not a National Weather Service product
 
 Severe Thunderstorm Watch
 Temecula Weather Service
@@ -57,45 +57,4 @@ You should monitor later forecasts and be alert for possible Severe Thunderstorm
 
 LAT...LON 3253 11715 3259 11651 3415 11694 3439 11858
 
-$$</description><instruction>You should monitor later forecasts and be alert for possible Severe Thunderstorm Warnings.</instruction><area><areaDesc>See warning polygon</areaDesc><polygon>32.53195910214716,-117.14593505859375 32.59214504604627,-116.50872802734375 34.147237120872795,-116.93719482421875 34.38783804946471,-118.57965087890625 32.53195910214716,-117.14593505859375</polygon></area></alert><alert><identifier>TWS-20261231-1798693445</identifier><sender>warnings.temeculaweatherservice.com</sender><sent>2026-12-31T05:04:05Z</sent><status>Actual</status><msgType>Alert</msgType><scope>Public</scope><category>Met</category><event>Special Marine Warning</event><urgency>Immediate</urgency><severity>Severe</severity><certainty>Observed</certainty><effective>2026-12-31T05:04:05Z</effective><expires>2026-12-31T06:31:56Z</expires><headline>Special Marine Warning issued by Temecula Weather Service</headline><description>UNOFFICIAL - not a National Weather Service product
-
-Special Marine Warning
-Temecula Weather Service
-December 30, 2026 at 9:04 PM PST
-
-The Temecula Weather Service has issued a
-
-* Special Marine Warning for...
-  Waters from Point Reyes to Pigeon Point 10-60 NM, Sonoma County, Coastal Waters from Point Reyes to Pigeon Point California out to 10 nm, and Marin County
-
-* Start (PT) 9:04 PM PST on December 30.
-
-* Until 10:31 PM PST on December 30.
-
-* At 8:47 PM PST, a cluster of storms was located near the waters off of Central California, moving NE at 39 knots.
-
-HAZARD... Dangerous cloud-to-surface lightning, Hail up to 0.75 inches in diameter, and Wind gusts of 34 knots.
-
-SOURCE... Radar indicated.
-
-IMPACT... Hazardous conditions for small vessels.
-
-WATERSPOUT... Possible
-
-* Locations impacted include...
-  open waters within the warning polygon
-
-PRECAUTIONARY/PREPAREDNESS ACTIONS...
-
-Move to safe harbor immediately. Gusty winds and higher waves can capsize or damage vessels. Wear a life jacket and stay below deck if possible.
-
-&amp;&amp;
-
-LAT...LON 3875 12352 3795 12544 3664 12471 3785 12257
-TIME...MOT...LOC 0447Z, moving NE at 39 knots, near the waters off of Central California
-HAIL THREAT... Radar indicated
-MAX HAIL SIZE... 0.75 inches
-WIND THREAT... Radar indicated
-MAX WIND GUST... 34 KT
-
-$$</description><instruction>Move to safe harbor immediately. Gusty winds and higher waves can capsize or damage vessels. Wear a life jacket and stay below deck if possible.</instruction><area><areaDesc>See warning polygon</areaDesc><polygon>38.746934486534606,-123.51613681640626 37.94996434374237,-125.43599765625001 36.63903031547789,-124.71090000000001 37.845931835049434,-122.57405917968751 38.746934486534606,-123.51613681640626</polygon></area></alert></warnings>
+$$</description><instruction>You should monitor later forecasts and be alert for possible Severe Thunderstorm Warnings.</instruction><area><areaDesc>See warning polygon</areaDesc><polygon>32.53195910214716,-117.14593505859375 32.59214504604627,-116.50872802734375 34.147237120872795,-116.93719482421875 34.38783804946471,-118.57965087890625 32.53195910214716,-117.14593505859375</polygon></area></alert></warnings>
