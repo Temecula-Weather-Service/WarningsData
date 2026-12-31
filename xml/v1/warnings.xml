@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<warnings xmlns="urn:oasis:names:tc:emergency:cap:1.2" xmlns:cap="urn:oasis:names:tc:emergency:cap:1.2" source="Temecula Weather Service" independent="true" updated="2026-12-31T19:58:39Z"><note>Independent weather information; not an official NWS or NOAA warning product.</note><alert><identifier>TWS-20261230-1798600232</identifier><sender>warnings.temeculaweatherservice.com</sender><sent>2026-12-30T03:10:32Z</sent><status>Actual</status><msgType>Alert</msgType><scope>Public</scope><category>Met</category><event>Severe Thunderstorm Watch</event><urgency>Immediate</urgency><severity>Severe</severity><certainty>Observed</certainty><effective>2027-01-01T12:00:00Z</effective><expires>2027-01-02T00:00:00Z</expires><headline>Severe Thunderstorm Watch issued by Temecula Weather Service</headline><description>UNOFFICIAL - not a National Weather Service product
+<warnings xmlns="urn:oasis:names:tc:emergency:cap:1.2" xmlns:cap="urn:oasis:names:tc:emergency:cap:1.2" source="Temecula Weather Service" independent="true" updated="2026-12-31T20:52:49Z"><note>Independent weather information; not an official NWS or NOAA warning product.</note><alert><identifier>TWS-20261230-1798600232</identifier><sender>warnings.temeculaweatherservice.com</sender><sent>2026-12-30T03:10:32Z</sent><status>Actual</status><msgType>Alert</msgType><scope>Public</scope><category>Met</category><event>Severe Thunderstorm Watch</event><urgency>Immediate</urgency><severity>Severe</severity><certainty>Observed</certainty><effective>2027-01-01T12:00:00Z</effective><expires>2027-01-02T00:00:00Z</expires><headline>Severe Thunderstorm Watch issued by Temecula Weather Service</headline><description>UNOFFICIAL - not a National Weather Service product
 
 Severe Thunderstorm Watch
 Temecula Weather Service
@@ -57,35 +57,4 @@ You should monitor later forecasts and be alert for possible Severe Thunderstorm
 
 LAT...LON 3253 11715 3259 11651 3415 11694 3439 11858
 
-$$</description><instruction>You should monitor later forecasts and be alert for possible Severe Thunderstorm Warnings.</instruction><area><areaDesc>See warning polygon</areaDesc><polygon>32.53195910214716,-117.14593505859375 32.59214504604627,-116.50872802734375 34.147237120872795,-116.93719482421875 34.38783804946471,-118.57965087890625 32.53195910214716,-117.14593505859375</polygon></area></alert><alert><identifier>TWS-20261231-1798747119</identifier><sender>warnings.temeculaweatherservice.com</sender><sent>2026-12-31T19:58:39Z</sent><status>Actual</status><msgType>Alert</msgType><scope>Public</scope><category>Met</category><event>Special Weather Statement</event><urgency>Immediate</urgency><severity>Severe</severity><certainty>Observed</certainty><effective>2026-12-31T19:58:39Z</effective><expires>2026-12-31T20:52:48Z</expires><headline>Special Weather Statement issued by Temecula Weather Service</headline><description>UNOFFICIAL - not a National Weather Service product
-
-Special Weather Statement
-Temecula Weather Service
-December 31, 2026 at 11:58 AM PST
-
-The Temecula Weather Service has issued a
-
-* Special Weather Statement for...
-  Los Angeles County
-
-* Start (PT) 11:58 AM PST on December 31.
-
-* Until 12:52 PM PST on December 31.
-
-* At 11:52 AM PST, a line of storms was located near Beverly Hills, moving NE at 39 mph.
-
-HAZARD... Wind gusts of 30 mph, Conditions are right for possibly a few funnel clouds to form. If you see one, head to the lowest room of an interior building., and Report severe weather to the National Weather Service, this warning is unnoficial and only shows possibility of this happening..
-
-SOURCE... Radar indicated.
-
-* Locations impacted include...
-  Pasadena
-
-&amp;&amp;
-
-LAT...LON 3409 11847 3436 11821 3414 11795 3399 11834
-TIME...MOT...LOC 1952Z, moving NE at 39 mph, near Beverly Hills
-WIND THREAT... Radar indicated
-MAX WIND GUST... 30 MPH
-
-$$</description><instruction /><area><areaDesc>See warning polygon</areaDesc><polygon>34.09450027761622,-118.47370751953125 34.36132964895555,-118.21003564453125 34.13884108194217,-117.95185693359375 33.98639339978695,-118.33500512695312 34.09450027761622,-118.47370751953125</polygon></area></alert></warnings>
+$$</description><instruction>You should monitor later forecasts and be alert for possible Severe Thunderstorm Warnings.</instruction><area><areaDesc>See warning polygon</areaDesc><polygon>32.53195910214716,-117.14593505859375 32.59214504604627,-116.50872802734375 34.147237120872795,-116.93719482421875 34.38783804946471,-118.57965087890625 32.53195910214716,-117.14593505859375</polygon></area></alert></warnings>

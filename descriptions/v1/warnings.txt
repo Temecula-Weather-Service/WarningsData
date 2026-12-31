@@ -1,49 +1,6 @@
 TEMECULA WEATHER SERVICE
 INDEPENDENT WEATHER WARNINGS
 
-Special Weather Statement — Special Weather Statement issued by Temecula Weather Service
-ID: TWS-20261231-1798747119
-Effective: 2026-12-31T19:58:39Z
-Expires: 2026-12-31T20:52:48Z
-
-UNOFFICIAL - not a National Weather Service product
-
-Special Weather Statement
-Temecula Weather Service
-December 31, 2026 at 11:58 AM PST
-
-The Temecula Weather Service has issued a
-
-* Special Weather Statement for...
-  Los Angeles County
-
-* Start (PT) 11:58 AM PST on December 31.
-
-* Until 12:52 PM PST on December 31.
-
-* At 11:52 AM PST, a line of storms was located near Beverly Hills, moving NE at 39 mph.
-
-HAZARD... Wind gusts of 30 mph, Conditions are right for possibly a few funnel clouds to form. If you see one, head to the lowest room of an interior building., and Report severe weather to the National Weather Service, this warning is unnoficial and only shows possibility of this happening..
-
-SOURCE... Radar indicated.
-
-* Locations impacted include...
-  Pasadena
-
-&&
-
-LAT...LON 3409 11847 3436 11821 3414 11795 3399 11834
-TIME...MOT...LOC 1952Z, moving NE at 39 mph, near Beverly Hills
-WIND THREAT... Radar indicated
-MAX WIND GUST... 30 MPH
-
-$$
-
-INSTRUCTIONS
-
-
------
-
 Severe Thunderstorm Watch — Severe Thunderstorm Watch issued by Temecula Weather Service
 ID: TWS-20261230-1798653275
 Effective: 2027-01-01T11:00:00Z
