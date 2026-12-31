@@ -4,8 +4,8 @@
   "metadata": {
     "sender": "Temecula Weather Service",
     "source": "Independent weather information; not an official NWS or NOAA product",
-    "updated": "2026-12-31T20:53:16Z",
-    "activeCount": 2
+    "updated": "2026-12-31T22:03:07Z",
+    "activeCount": 3
   },
   "features": [
     {
@@ -119,6 +119,72 @@
         "description": "UNOFFICIAL - not a National Weather Service product\n\nSevere Thunderstorm Watch\nTemecula Weather Service\nDecember 30, 2026 at 9:54 AM PST\n\nThe Temecula Weather Service has issued a\n\n* Severe Thunderstorm Watch for...\n  San Diego County, San Bernardino County, and Los Angeles County\n\n* Start (PT) 3:00 AM PST on January 1.\n\n* Until 6:30 PM PST on January 1.\n\nHAZARD... Conditions are favorable for the development of severe weather on 01/01/2027, including tornadoes, large hail, and damaging winds, in and close to the watch area. While severe weather may not be imminent, persons should remain alert for rapidly changing weather conditions, and listen to later statements and possible warnings. Listen to the NWS for forecasts and verifications, as this forecast is unofficial..\n\nSOURCE... Models indicated.\n\n* Locations impacted include...\n  Los Angeles, Irvine, San Diego, San Bernardino, Oceanside, Riverside, National City, and Pasadena\n\nPRECAUTIONARY/PREPAREDNESS ACTIONS...\n\nYou should monitor later forecasts and be alert for possible Severe Thunderstorm Warnings.\n\n&&\n\nLAT...LON 3253 11715 3259 11651 3415 11694 3439 11858\n\n$$",
         "instruction": "You should monitor later forecasts and be alert for possible Severe Thunderstorm Warnings.",
         "areas": [],
+        "revision": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "TWS-20261231-1798754586",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -117.80062326049804,
+              33.534849984455725
+            ],
+            [
+              -117.98327096557617,
+              33.380176569340186
+            ],
+            [
+              -117.77041085815429,
+              33.290684044053485
+            ],
+            [
+              -117.62346871948242,
+              33.40310855559986
+            ],
+            [
+              -117.80062326049804,
+              33.534849984455725
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "TWS-20261231-1798754586",
+        "sender": "Temecula Weather Service",
+        "event": "Special Marine Warning",
+        "status": "Actual",
+        "messageType": "Alert",
+        "sent": "2026-12-31T22:03:06Z",
+        "effective": "2026-12-31T22:03:06Z",
+        "expires": "2026-12-31T22:48:00Z",
+        "threat": "Moderate",
+        "hazards": [
+          "Wind gusts of 39 mph",
+          "Possible Waterspout"
+        ],
+        "sources": [
+          "Radar indicated"
+        ],
+        "impacts": [
+          "small vessels"
+        ],
+        "actions": [
+          "Move to safe harbor immediately. Gusty winds and higher waves can capsize or damage vessels. Wear a life jacket and stay below deck if possible."
+        ],
+        "headline": "Special Marine Warning issued by Temecula Weather Service",
+        "description": "UNOFFICIAL - not a National Weather Service product\n\nSpecial Marine Warning\nTemecula Weather Service\nDecember 31, 2026 at 2:03 PM PST\n\nThe Temecula Weather Service has issued a\n\n* Special Marine Warning for...\n  Inner waters from Point Mugu to San Mateo Pt. CA including Santa Catalina and Anacapa Islands, Orange County, and Waters from San Mateo point to the Mexican Border Extending 10 to 60 nm out including San Clemente Island\n\n* Start (PT) 2:03 PM PST on December 31.\n\n* Until 2:48 PM PST on December 31.\n\n* At 11:52 AM PST, a line of storms was located near the waters off of Dana Point, moving NE at 26 knots.\n\nHAZARD... Wind gusts of 34 knots and Possible Waterspout.\n\nSOURCE... Radar indicated.\n\nIMPACT... Hazardous conditions for small vessels.\n\n* Locations impacted include...\n  open waters within the warning polygon\n\nPRECAUTIONARY/PREPAREDNESS ACTIONS...\n\nMove to safe harbor immediately. Gusty winds and higher waves can capsize or damage vessels. Wear a life jacket and stay below deck if possible.\n\n&&\n\nLAT...LON 3353 11780 3338 11798 3329 11777 3340 11762\nTIME...MOT...LOC 1952Z, moving NE at 26 knots, near the waters off of Dana Point\nWIND THREAT... Radar indicated\nMAX WIND GUST... 34 KT\n\n$$",
+        "instruction": "Move to safe harbor immediately. Gusty winds and higher waves can capsize or damage vessels. Wear a life jacket and stay below deck if possible.",
+        "areas": [],
+        "storm": {
+          "observedAt": "2026-12-31T19:52:48.555Z",
+          "location": "the waters off of Dana Point",
+          "movementDirection": "NE",
+          "movementMph": 30
+        },
         "revision": 1
       }
     }
