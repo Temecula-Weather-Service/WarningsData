@@ -1,6 +1,59 @@
 TEMECULA WEATHER SERVICE
 INDEPENDENT WEATHER WARNINGS
 
+Special Marine Warning — Special Marine Warning issued by Temecula Weather Service
+ID: TWS-20261231-1798693445
+Effective: 2026-12-31T05:04:05Z
+Expires: 2026-12-31T06:31:56Z
+
+UNOFFICIAL - not a National Weather Service product
+
+Special Marine Warning
+Temecula Weather Service
+December 30, 2026 at 9:04 PM PST
+
+The Temecula Weather Service has issued a
+
+* Special Marine Warning for...
+  Waters from Point Reyes to Pigeon Point 10-60 NM, Sonoma County, Coastal Waters from Point Reyes to Pigeon Point California out to 10 nm, and Marin County
+
+* Start (PT) 9:04 PM PST on December 30.
+
+* Until 10:31 PM PST on December 30.
+
+* At 8:47 PM PST, a cluster of storms was located near the waters off of Central California, moving NE at 39 knots.
+
+HAZARD... Dangerous cloud-to-surface lightning, Hail up to 0.75 inches in diameter, and Wind gusts of 34 knots.
+
+SOURCE... Radar indicated.
+
+IMPACT... Hazardous conditions for small vessels.
+
+WATERSPOUT... Possible
+
+* Locations impacted include...
+  open waters within the warning polygon
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+Move to safe harbor immediately. Gusty winds and higher waves can capsize or damage vessels. Wear a life jacket and stay below deck if possible.
+
+&&
+
+LAT...LON 3875 12352 3795 12544 3664 12471 3785 12257
+TIME...MOT...LOC 0447Z, moving NE at 39 knots, near the waters off of Central California
+HAIL THREAT... Radar indicated
+MAX HAIL SIZE... 0.75 inches
+WIND THREAT... Radar indicated
+MAX WIND GUST... 34 KT
+
+$$
+
+INSTRUCTIONS
+Move to safe harbor immediately. Gusty winds and higher waves can capsize or damage vessels. Wear a life jacket and stay below deck if possible.
+
+-----
+
 Severe Thunderstorm Watch — Severe Thunderstorm Watch issued by Temecula Weather Service
 ID: TWS-20261230-1798653275
 Effective: 2027-01-01T11:00:00Z
