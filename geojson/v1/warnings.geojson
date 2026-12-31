@@ -4,8 +4,8 @@
   "metadata": {
     "sender": "Temecula Weather Service",
     "source": "Independent weather information; not an official NWS or NOAA product",
-    "updated": "2026-12-31T22:03:07Z",
-    "activeCount": 3
+    "updated": "2026-12-31T22:12:27Z",
+    "activeCount": 4
   },
   "features": [
     {
@@ -178,6 +178,71 @@
         "headline": "Special Marine Warning issued by Temecula Weather Service",
         "description": "UNOFFICIAL - not a National Weather Service product\n\nSpecial Marine Warning\nTemecula Weather Service\nDecember 31, 2026 at 2:03 PM PST\n\nThe Temecula Weather Service has issued a\n\n* Special Marine Warning for...\n  Inner waters from Point Mugu to San Mateo Pt. CA including Santa Catalina and Anacapa Islands, Orange County, and Waters from San Mateo point to the Mexican Border Extending 10 to 60 nm out including San Clemente Island\n\n* Start (PT) 2:03 PM PST on December 31.\n\n* Until 2:48 PM PST on December 31.\n\n* At 11:52 AM PST, a line of storms was located near the waters off of Dana Point, moving NE at 26 knots.\n\nHAZARD... Wind gusts of 34 knots and Possible Waterspout.\n\nSOURCE... Radar indicated.\n\nIMPACT... Hazardous conditions for small vessels.\n\n* Locations impacted include...\n  open waters within the warning polygon\n\nPRECAUTIONARY/PREPAREDNESS ACTIONS...\n\nMove to safe harbor immediately. Gusty winds and higher waves can capsize or damage vessels. Wear a life jacket and stay below deck if possible.\n\n&&\n\nLAT...LON 3353 11780 3338 11798 3329 11777 3340 11762\nTIME...MOT...LOC 1952Z, moving NE at 26 knots, near the waters off of Dana Point\nWIND THREAT... Radar indicated\nMAX WIND GUST... 34 KT\n\n$$",
         "instruction": "Move to safe harbor immediately. Gusty winds and higher waves can capsize or damage vessels. Wear a life jacket and stay below deck if possible.",
+        "areas": [],
+        "storm": {
+          "observedAt": "2026-12-31T19:52:48.555Z",
+          "location": "the waters off of Dana Point",
+          "movementDirection": "NE",
+          "movementMph": 30
+        },
+        "revision": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "TWS-20261231-1798755147",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -117.79495843505859,
+              33.54171795159074
+            ],
+            [
+              -117.70500787353515,
+              33.8365235608911
+            ],
+            [
+              -117.4166167602539,
+              33.8199818644551
+            ],
+            [
+              -117.58965142822265,
+              33.38877677316552
+            ],
+            [
+              -117.79495843505859,
+              33.54171795159074
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "TWS-20261231-1798755147",
+        "sender": "Temecula Weather Service",
+        "event": "Special Weather Statement",
+        "status": "Actual",
+        "messageType": "Alert",
+        "sent": "2026-12-31T22:12:27Z",
+        "effective": "2026-12-31T22:12:27Z",
+        "expires": "2026-12-31T22:48:00Z",
+        "threat": "Moderate",
+        "hazards": [
+          "Wind gusts of 40 mph",
+          "Wind gusts of Conditions are right for possibly a few funnel clouds to form. If you see one, head to the lowest room of an interior building. mph",
+          "Report severe weather to the National Weather Service, this warning is unofficial and only shows possibility of this happening, listen to the NWS for verifications."
+        ],
+        "sources": [
+          "Radar indicated"
+        ],
+        "impacts": [
+          "trees"
+        ],
+        "actions": [],
+        "headline": "Special Weather Statement issued by Temecula Weather Service",
+        "description": "UNOFFICIAL - not a National Weather Service product\n\nSpecial Weather Statement\nTemecula Weather Service\nDecember 31, 2026 at 2:12 PM PST\n\nThe Temecula Weather Service has issued a\n\n* Special Weather Statement for...\n  Orange County, Inner waters from Point Mugu to San Mateo Pt. CA including Santa Catalina and Anacapa Islands, and San Diego County\n\n* Start (PT) 2:12 PM PST on December 31.\n\n* Until 2:48 PM PST on December 31.\n\n* At 11:52 AM PST, a line of storms was located near the waters off of Dana Point, moving NE at 30 mph.\n\nHAZARD... Wind gusts of 40 mph, Wind gusts of Conditions are right for possibly a few funnel clouds to form. If you see one, head to the lowest room of an interior building. mph, and Report severe weather to the National Weather Service, this warning is unofficial and only shows possibility of this happening, listen to the NWS for verifications..\n\nSOURCE... Radar indicated.\n\nIMPACT... Damage to trees is expected. Flying debris may be dangerous.\n\n* Locations impacted include...\n  the area within the warning polygon\n\n&&\n\nLAT...LON 3354 11779 3384 11771 3382 11742 3339 11759\nTIME...MOT...LOC 1952Z, moving NE at 30 mph, near the waters off of Dana Point\nWIND THREAT... Radar indicated\nMAX WIND GUST... 40 MPH\n\n$$",
+        "instruction": "",
         "areas": [],
         "storm": {
           "observedAt": "2026-12-31T19:52:48.555Z",

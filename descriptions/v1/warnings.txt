@@ -1,6 +1,51 @@
 TEMECULA WEATHER SERVICE
 INDEPENDENT WEATHER WARNINGS
 
+Special Weather Statement — Special Weather Statement issued by Temecula Weather Service
+ID: TWS-20261231-1798755147
+Effective: 2026-12-31T22:12:27Z
+Expires: 2026-12-31T22:48:00Z
+
+UNOFFICIAL - not a National Weather Service product
+
+Special Weather Statement
+Temecula Weather Service
+December 31, 2026 at 2:12 PM PST
+
+The Temecula Weather Service has issued a
+
+* Special Weather Statement for...
+  Orange County, Inner waters from Point Mugu to San Mateo Pt. CA including Santa Catalina and Anacapa Islands, and San Diego County
+
+* Start (PT) 2:12 PM PST on December 31.
+
+* Until 2:48 PM PST on December 31.
+
+* At 11:52 AM PST, a line of storms was located near the waters off of Dana Point, moving NE at 30 mph.
+
+HAZARD... Wind gusts of 40 mph, Wind gusts of Conditions are right for possibly a few funnel clouds to form. If you see one, head to the lowest room of an interior building. mph, and Report severe weather to the National Weather Service, this warning is unofficial and only shows possibility of this happening, listen to the NWS for verifications..
+
+SOURCE... Radar indicated.
+
+IMPACT... Damage to trees is expected. Flying debris may be dangerous.
+
+* Locations impacted include...
+  the area within the warning polygon
+
+&&
+
+LAT...LON 3354 11779 3384 11771 3382 11742 3339 11759
+TIME...MOT...LOC 1952Z, moving NE at 30 mph, near the waters off of Dana Point
+WIND THREAT... Radar indicated
+MAX WIND GUST... 40 MPH
+
+$$
+
+INSTRUCTIONS
+
+
+-----
+
 Special Marine Warning — Special Marine Warning issued by Temecula Weather Service
 ID: TWS-20261231-1798754586
 Effective: 2026-12-31T22:03:06Z
