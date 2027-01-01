@@ -4,8 +4,8 @@
   "metadata": {
     "sender": "Temecula Weather Service",
     "source": "Independent weather information; not an official NWS or NOAA product",
-    "updated": "2026-12-31T22:48:21Z",
-    "activeCount": 2
+    "updated": "2027-01-01T05:22:13Z",
+    "activeCount": 3
   },
   "features": [
     {
@@ -119,6 +119,73 @@
         "description": "UNOFFICIAL - not a National Weather Service product\n\nSevere Thunderstorm Watch\nTemecula Weather Service\nDecember 30, 2026 at 9:54 AM PST\n\nThe Temecula Weather Service has issued a\n\n* Severe Thunderstorm Watch for...\n  San Diego County, San Bernardino County, and Los Angeles County\n\n* Start (PT) 3:00 AM PST on January 1.\n\n* Until 6:30 PM PST on January 1.\n\nHAZARD... Conditions are favorable for the development of severe weather on 01/01/2027, including tornadoes, large hail, and damaging winds, in and close to the watch area. While severe weather may not be imminent, persons should remain alert for rapidly changing weather conditions, and listen to later statements and possible warnings. Listen to the NWS for forecasts and verifications, as this forecast is unofficial..\n\nSOURCE... Models indicated.\n\n* Locations impacted include...\n  Los Angeles, Irvine, San Diego, San Bernardino, Oceanside, Riverside, National City, and Pasadena\n\nPRECAUTIONARY/PREPAREDNESS ACTIONS...\n\nYou should monitor later forecasts and be alert for possible Severe Thunderstorm Warnings.\n\n&&\n\nLAT...LON 3253 11715 3259 11651 3415 11694 3439 11858\n\n$$",
         "instruction": "You should monitor later forecasts and be alert for possible Severe Thunderstorm Warnings.",
         "areas": [],
+        "revision": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "TWS-20270101-1798780933",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -118.11650021972656,
+              33.801225573280604
+            ],
+            [
+              -118.02448972167969,
+              34.116744234363544
+            ],
+            [
+              -117.75944455566406,
+              34.0951395632421
+            ],
+            [
+              -117.88166745605469,
+              33.765842081002695
+            ],
+            [
+              -118.11650021972656,
+              33.801225573280604
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "TWS-20270101-1798780933",
+        "sender": "Temecula Weather Service",
+        "event": "Special Weather Statement",
+        "status": "Actual",
+        "messageType": "Alert",
+        "sent": "2027-01-01T05:22:13Z",
+        "effective": "2027-01-01T05:22:13Z",
+        "expires": "2027-01-01T05:48:28Z",
+        "threat": "Moderate",
+        "hazards": [
+          "Wind gusts of 30 mph",
+          "Condtitions are right for possibly a few funnel clouds to form. If you see one, head to the lowest room of an interior building.",
+          "Hail up to 0.25 inches in diameter"
+        ],
+        "sources": [
+          "Radar indicated"
+        ],
+        "impacts": [
+          "trees"
+        ],
+        "actions": [
+          "Report severe weather to the National Weather Service, this warning is unofficial and only shows possibility of this happening, listen to the NWS for verifications."
+        ],
+        "headline": "Special Weather Statement issued by Temecula Weather Service",
+        "description": "UNOFFICIAL - not a National Weather Service product\n\nSpecial Weather Statement\nTemecula Weather Service\nDecember 31, 2026 at 9:22 PM PST\n\nThe Temecula Weather Service has issued a\n\n* Special Weather Statement for...\n  Los Angeles County\n\n* Start (PT) 9:22 PM PST on December 31.\n\n* Until 9:48 PM PST on December 31.\n\n* At 8:48 PM PST, a storm was located near Fullerton, moving NE at 31 mph.\n\nHAZARD... Wind gusts of 30 mph, Condtitions are right for possibly a few funnel clouds to form. If you see one, head to the lowest room of an interior building., and Hail up to 0.25 inches in diameter.\n\nSOURCE... Radar indicated.\n\nIMPACT... Damage to trees is expected. Flying debris may be dangerous.\n\n* Locations impacted include...\n  the area within the warning polygon\n\nPRECAUTIONARY/PREPAREDNESS ACTIONS...\n\nReport severe weather to the National Weather Service, this warning is unofficial and only shows possibility of this happening, listen to the NWS for verifications.\n\n&&\n\nLAT...LON 3380 11812 3412 11802 3410 11776 3377 11788\nTIME...MOT...LOC 0448Z, moving NE at 31 mph, near Fullerton\nHAIL THREAT... Radar indicated\nMAX HAIL SIZE... 0.25 inches\nWIND THREAT... Radar indicated\nMAX WIND GUST... 30 MPH\n\n$$",
+        "instruction": "Report severe weather to the National Weather Service, this warning is unofficial and only shows possibility of this happening, listen to the NWS for verifications.",
+        "areas": [],
+        "storm": {
+          "observedAt": "2027-01-01T04:48:28.984Z",
+          "location": "Fullerton",
+          "movementDirection": "NE",
+          "movementMph": 31
+        },
         "revision": 1
       }
     }

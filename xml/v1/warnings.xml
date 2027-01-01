@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<warnings xmlns="urn:oasis:names:tc:emergency:cap:1.2" xmlns:cap="urn:oasis:names:tc:emergency:cap:1.2" source="Temecula Weather Service" independent="true" updated="2026-12-31T22:48:21Z"><note>Independent weather information; not an official NWS or NOAA warning product.</note><alert><identifier>TWS-20261230-1798600232</identifier><sender>warnings.temeculaweatherservice.com</sender><sent>2026-12-30T03:10:32Z</sent><status>Actual</status><msgType>Alert</msgType><scope>Public</scope><category>Met</category><event>Severe Thunderstorm Watch</event><urgency>Immediate</urgency><severity>Severe</severity><certainty>Observed</certainty><effective>2027-01-01T12:00:00Z</effective><expires>2027-01-02T00:00:00Z</expires><headline>Severe Thunderstorm Watch issued by Temecula Weather Service</headline><description>UNOFFICIAL - not a National Weather Service product
+<warnings xmlns="urn:oasis:names:tc:emergency:cap:1.2" xmlns:cap="urn:oasis:names:tc:emergency:cap:1.2" source="Temecula Weather Service" independent="true" updated="2027-01-01T05:22:13Z"><note>Independent weather information; not an official NWS or NOAA warning product.</note><alert><identifier>TWS-20261230-1798600232</identifier><sender>warnings.temeculaweatherservice.com</sender><sent>2026-12-30T03:10:32Z</sent><status>Actual</status><msgType>Alert</msgType><scope>Public</scope><category>Met</category><event>Severe Thunderstorm Watch</event><urgency>Immediate</urgency><severity>Severe</severity><certainty>Observed</certainty><effective>2027-01-01T12:00:00Z</effective><expires>2027-01-02T00:00:00Z</expires><headline>Severe Thunderstorm Watch issued by Temecula Weather Service</headline><description>UNOFFICIAL - not a National Weather Service product
 
 Severe Thunderstorm Watch
 Temecula Weather Service
@@ -57,4 +57,43 @@ You should monitor later forecasts and be alert for possible Severe Thunderstorm
 
 LAT...LON 3253 11715 3259 11651 3415 11694 3439 11858
 
-$$</description><instruction>You should monitor later forecasts and be alert for possible Severe Thunderstorm Warnings.</instruction><area><areaDesc>See warning polygon</areaDesc><polygon>32.53195910214716,-117.14593505859375 32.59214504604627,-116.50872802734375 34.147237120872795,-116.93719482421875 34.38783804946471,-118.57965087890625 32.53195910214716,-117.14593505859375</polygon></area></alert></warnings>
+$$</description><instruction>You should monitor later forecasts and be alert for possible Severe Thunderstorm Warnings.</instruction><area><areaDesc>See warning polygon</areaDesc><polygon>32.53195910214716,-117.14593505859375 32.59214504604627,-116.50872802734375 34.147237120872795,-116.93719482421875 34.38783804946471,-118.57965087890625 32.53195910214716,-117.14593505859375</polygon></area></alert><alert><identifier>TWS-20270101-1798780933</identifier><sender>warnings.temeculaweatherservice.com</sender><sent>2027-01-01T05:22:13Z</sent><status>Actual</status><msgType>Alert</msgType><scope>Public</scope><category>Met</category><event>Special Weather Statement</event><urgency>Immediate</urgency><severity>Severe</severity><certainty>Observed</certainty><effective>2027-01-01T05:22:13Z</effective><expires>2027-01-01T05:48:28Z</expires><headline>Special Weather Statement issued by Temecula Weather Service</headline><description>UNOFFICIAL - not a National Weather Service product
+
+Special Weather Statement
+Temecula Weather Service
+December 31, 2026 at 9:22 PM PST
+
+The Temecula Weather Service has issued a
+
+* Special Weather Statement for...
+  Los Angeles County
+
+* Start (PT) 9:22 PM PST on December 31.
+
+* Until 9:48 PM PST on December 31.
+
+* At 8:48 PM PST, a storm was located near Fullerton, moving NE at 31 mph.
+
+HAZARD... Wind gusts of 30 mph, Condtitions are right for possibly a few funnel clouds to form. If you see one, head to the lowest room of an interior building., and Hail up to 0.25 inches in diameter.
+
+SOURCE... Radar indicated.
+
+IMPACT... Damage to trees is expected. Flying debris may be dangerous.
+
+* Locations impacted include...
+  the area within the warning polygon
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+Report severe weather to the National Weather Service, this warning is unofficial and only shows possibility of this happening, listen to the NWS for verifications.
+
+&amp;&amp;
+
+LAT...LON 3380 11812 3412 11802 3410 11776 3377 11788
+TIME...MOT...LOC 0448Z, moving NE at 31 mph, near Fullerton
+HAIL THREAT... Radar indicated
+MAX HAIL SIZE... 0.25 inches
+WIND THREAT... Radar indicated
+MAX WIND GUST... 30 MPH
+
+$$</description><instruction>Report severe weather to the National Weather Service, this warning is unofficial and only shows possibility of this happening, listen to the NWS for verifications.</instruction><area><areaDesc>See warning polygon</areaDesc><polygon>33.801225573280604,-118.11650021972656 34.116744234363544,-118.02448972167969 34.0951395632421,-117.75944455566406 33.765842081002695,-117.88166745605469 33.801225573280604,-118.11650021972656</polygon></area></alert></warnings>
