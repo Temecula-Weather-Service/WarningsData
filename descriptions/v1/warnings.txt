@@ -1,57 +1,6 @@
 TEMECULA WEATHER SERVICE
 INDEPENDENT WEATHER WARNINGS
 
-Special Weather Statement — Special Weather Statement issued by Temecula Weather Service
-ID: TWS-20270101-1798780933
-Effective: 2027-01-01T05:22:13Z
-Expires: 2027-01-01T05:48:28Z
-
-UNOFFICIAL - not a National Weather Service product
-
-Special Weather Statement
-Temecula Weather Service
-December 31, 2026 at 9:22 PM PST
-
-The Temecula Weather Service has issued a
-
-* Special Weather Statement for...
-  Los Angeles County
-
-* Start (PT) 9:22 PM PST on December 31.
-
-* Until 9:48 PM PST on December 31.
-
-* At 8:48 PM PST, a storm was located near Fullerton, moving NE at 31 mph.
-
-HAZARD... Wind gusts of 30 mph, Condtitions are right for possibly a few funnel clouds to form. If you see one, head to the lowest room of an interior building., and Hail up to 0.25 inches in diameter.
-
-SOURCE... Radar indicated.
-
-IMPACT... Damage to trees is expected. Flying debris may be dangerous.
-
-* Locations impacted include...
-  the area within the warning polygon
-
-PRECAUTIONARY/PREPAREDNESS ACTIONS...
-
-Report severe weather to the National Weather Service, this warning is unofficial and only shows possibility of this happening, listen to the NWS for verifications.
-
-&&
-
-LAT...LON 3380 11812 3412 11802 3410 11776 3377 11788
-TIME...MOT...LOC 0448Z, moving NE at 31 mph, near Fullerton
-HAIL THREAT... Radar indicated
-MAX HAIL SIZE... 0.25 inches
-WIND THREAT... Radar indicated
-MAX WIND GUST... 30 MPH
-
-$$
-
-INSTRUCTIONS
-Report severe weather to the National Weather Service, this warning is unofficial and only shows possibility of this happening, listen to the NWS for verifications.
-
------
-
 Severe Thunderstorm Watch — Severe Thunderstorm Watch issued by Temecula Weather Service
 ID: TWS-20261230-1798653275
 Effective: 2027-01-01T11:00:00Z
