@@ -1,33 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<warnings xmlns="urn:oasis:names:tc:emergency:cap:1.2" xmlns:cap="urn:oasis:names:tc:emergency:cap:1.2" source="Temecula Weather Service" independent="true" updated="2027-01-01T05:48:58Z"><note>Independent weather information; not an official NWS or NOAA warning product.</note><alert><identifier>TWS-20261230-1798600232</identifier><sender>warnings.temeculaweatherservice.com</sender><sent>2026-12-30T03:10:32Z</sent><status>Actual</status><msgType>Alert</msgType><scope>Public</scope><category>Met</category><event>Severe Thunderstorm Watch</event><urgency>Immediate</urgency><severity>Severe</severity><certainty>Observed</certainty><effective>2027-01-01T12:00:00Z</effective><expires>2027-01-02T00:00:00Z</expires><headline>Severe Thunderstorm Watch issued by Temecula Weather Service</headline><description>UNOFFICIAL - not a National Weather Service product
-
-Severe Thunderstorm Watch
-Temecula Weather Service
-December 29, 2026 at 7:10 PM PST
-
-The Temecula Weather Service has issued a
-
-* Severe Thunderstorm Watch for...
-  Waters from Pt. Sal to Santa Cruz Island CA and westward 60 nm including San Miguel and Santa Rosa Islands, Santa Barbara County, and Los Angeles County
-
-* Until 4:00 PM PST on January 1.
-
-HAZARD... Conditions are favorable for the development of severe weather on 01/01/2027, including damaging winds and a possibility of tornadoes, in and close to the watch area. While severe weather may not be imminent, persons should remain alert for rapidly changing weather conditions, and listen to later statements and possible warnings. Listen to the NWS for forecasts and verifications..
-
-SOURCE... Models indicated.
-
-* Locations impacted include...
-  Los Angeles, Irvine, Long Beach, Santa Barbara, and Pasadena
-
-PRECAUTIONARY/PREPAREDNESS ACTIONS...
-
-You should monitor later forecasts and be alert for possible Severe Thunderstorm Warnings.
-
-&amp;&amp;
-
-LAT...LON 3462 12065 3472 11897 3425 11800 3349 11773
-
-$$</description><instruction>You should monitor later forecasts and be alert for possible Severe Thunderstorm Warnings.</instruction><area><areaDesc>See warning polygon</areaDesc><polygon>34.622205089439426,-120.65405523777008 34.721594580242055,-118.97314703464508 34.24616399381824,-117.99536383152008 33.49360873383287,-117.72619879245758 34.622205089439426,-120.65405523777008</polygon></area></alert><alert><identifier>TWS-20261230-1798653275</identifier><sender>warnings.temeculaweatherservice.com</sender><sent>2026-12-30T17:54:35Z</sent><status>Actual</status><msgType>Alert</msgType><scope>Public</scope><category>Met</category><event>Severe Thunderstorm Watch</event><urgency>Immediate</urgency><severity>Severe</severity><certainty>Observed</certainty><effective>2027-01-01T11:00:00Z</effective><expires>2027-01-02T02:30:00Z</expires><headline>Severe Thunderstorm Watch issued by Temecula Weather Service</headline><description>UNOFFICIAL - not a National Weather Service product
+<warnings xmlns="urn:oasis:names:tc:emergency:cap:1.2" xmlns:cap="urn:oasis:names:tc:emergency:cap:1.2" source="Temecula Weather Service" independent="true" updated="2027-01-02T00:00:00Z"><note>Independent weather information; not an official NWS or NOAA warning product.</note><alert><identifier>TWS-20261230-1798653275</identifier><sender>warnings.temeculaweatherservice.com</sender><sent>2026-12-30T17:54:35Z</sent><status>Actual</status><msgType>Alert</msgType><scope>Public</scope><category>Met</category><event>Severe Thunderstorm Watch</event><urgency>Immediate</urgency><severity>Severe</severity><certainty>Observed</certainty><effective>2027-01-01T11:00:00Z</effective><expires>2027-01-02T02:30:00Z</expires><headline>Severe Thunderstorm Watch issued by Temecula Weather Service</headline><description>UNOFFICIAL - not a National Weather Service product
 
 Severe Thunderstorm Watch
 Temecula Weather Service

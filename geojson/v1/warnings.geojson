@@ -4,67 +4,10 @@
   "metadata": {
     "sender": "Temecula Weather Service",
     "source": "Independent weather information; not an official NWS or NOAA product",
-    "updated": "2027-01-01T05:48:58Z",
-    "activeCount": 2
+    "updated": "2027-01-02T00:00:00Z",
+    "activeCount": 1
   },
   "features": [
-    {
-      "type": "Feature",
-      "id": "TWS-20261230-1798600232",
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              -120.65405523777008,
-              34.622205089439426
-            ],
-            [
-              -118.97314703464508,
-              34.721594580242055
-            ],
-            [
-              -117.99536383152008,
-              34.24616399381824
-            ],
-            [
-              -117.72619879245758,
-              33.49360873383287
-            ],
-            [
-              -120.65405523777008,
-              34.622205089439426
-            ]
-          ]
-        ]
-      },
-      "properties": {
-        "id": "TWS-20261230-1798600232",
-        "sender": "Temecula Weather Service",
-        "event": "Severe Thunderstorm Watch",
-        "status": "Actual",
-        "messageType": "Alert",
-        "sent": "2026-12-30T03:10:32Z",
-        "effective": "2027-01-01T12:00:00Z",
-        "expires": "2027-01-02T00:00:00Z",
-        "threat": "Severe",
-        "hazards": [
-          "Conditions are favorable for the development of severe weather on 01/01/2027, including damaging winds and a possibility of tornadoes, in and close to the watch area. While severe weather may not be imminent, persons should remain alert for rapidly changing weather conditions, and listen to later statements and possible warnings. Listen to the NWS for forecasts and verifications."
-        ],
-        "sources": [
-          "Models indicated"
-        ],
-        "impacts": [],
-        "actions": [
-          "You should monitor later forecasts and be alert for possible Severe Thunderstorm Warnings."
-        ],
-        "headline": "Severe Thunderstorm Watch issued by Temecula Weather Service",
-        "description": "UNOFFICIAL - not a National Weather Service product\n\nSevere Thunderstorm Watch\nTemecula Weather Service\nDecember 29, 2026 at 7:10 PM PST\n\nThe Temecula Weather Service has issued a\n\n* Severe Thunderstorm Watch for...\n  Waters from Pt. Sal to Santa Cruz Island CA and westward 60 nm including San Miguel and Santa Rosa Islands, Santa Barbara County, and Los Angeles County\n\n* Until 4:00 PM PST on January 1.\n\nHAZARD... Conditions are favorable for the development of severe weather on 01/01/2027, including damaging winds and a possibility of tornadoes, in and close to the watch area. While severe weather may not be imminent, persons should remain alert for rapidly changing weather conditions, and listen to later statements and possible warnings. Listen to the NWS for forecasts and verifications..\n\nSOURCE... Models indicated.\n\n* Locations impacted include...\n  Los Angeles, Irvine, Long Beach, Santa Barbara, and Pasadena\n\nPRECAUTIONARY/PREPAREDNESS ACTIONS...\n\nYou should monitor later forecasts and be alert for possible Severe Thunderstorm Warnings.\n\n&&\n\nLAT...LON 3462 12065 3472 11897 3425 11800 3349 11773\n\n$$",
-        "instruction": "You should monitor later forecasts and be alert for possible Severe Thunderstorm Warnings.",
-        "areas": [],
-        "revision": 1
-      }
-    },
     {
       "type": "Feature",
       "id": "TWS-20261230-1798653275",
