@@ -44,5 +44,4 @@ You should monitor later forecasts and be alert for possible Severe Thunderstorm
 -----
 
 
-
 This is an independent weather information feed, not an official NWS or NOAA warning product.
